@@ -1,0 +1,772 @@
+[
+  {
+    "id": 1,
+    "capitulos": [
+      1
+    ],
+    "tipo": "Lectura",
+    "titulo": "Inventario de fondos históricos",
+    "fuente": "AGN",
+    "uso": "Identificar procedencia y contexto de documentos.",
+    "licencia": "Solo consulta · derechos por verificar",
+    "url": "https://fondosdocumentales.agn.gob.pe/index.php/archivo-general-de-la-nacion"
+  },
+  {
+    "id": 2,
+    "capitulos": [
+      1,
+      16
+    ],
+    "tipo": "Lectura",
+    "titulo": "Archivo del Congreso",
+    "fuente": "Congreso del Perú",
+    "uso": "Rastrear debates y documentos legislativos.",
+    "licencia": "Solo consulta · derechos por verificar",
+    "url": "https://www3.congreso.gob.pe/Archivo/"
+  },
+  {
+    "id": 3,
+    "capitulos": [
+      2
+    ],
+    "tipo": "Lectura",
+    "titulo": "Poblamiento americano en el Pleistoceno tardío",
+    "fuente": "PubMed",
+    "uso": "Comparar rutas y evidencias arqueológicas.",
+    "licencia": "Solo consulta · derechos por verificar",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31296740/"
+  },
+  {
+    "id": 4,
+    "capitulos": [
+      2
+    ],
+    "tipo": "Lectura",
+    "titulo": "Cronología genética del poblamiento americano",
+    "fuente": "PubMed",
+    "uso": "Distinguir estimaciones genéticas de fechas arqueológicas.",
+    "licencia": "Solo consulta · derechos por verificar",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/27051878/"
+  },
+  {
+    "id": 5,
+    "capitulos": [
+      3
+    ],
+    "tipo": "Lectura",
+    "titulo": "Restos humanos de Lauricocha",
+    "fuente": "PubMed",
+    "uso": "Revisar dataciones y métodos de investigación.",
+    "licencia": "Solo consulta · derechos por verificar",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/26061688/"
+  },
+  {
+    "id": 6,
+    "capitulos": [
+      3,
+      4
+    ],
+    "tipo": "Lectura",
+    "titulo": "Áspero, ciudad pesquera",
+    "fuente": "Zona Arqueológica Caral",
+    "uso": "Relacionar pesca, arquitectura y organización social.",
+    "licencia": "Solo consulta · derechos por verificar",
+    "url": "https://www.zonacaral.gob.pe/downloads/publicaciones/libro-aspero-ciudad-pesquera-de-la-civilizacion-caral-2008.pdf"
+  },
+  {
+    "id": 7,
+    "capitulos": [
+      3
+    ],
+    "tipo": "Lectura",
+    "titulo": "Caral, Áspero y Vichama",
+    "fuente": "Ministerio de Cultura",
+    "uso": "Localizar tres asentamientos del norte chico.",
+    "licencia": "Solo consulta · derechos por verificar",
+    "url": "https://www.gob.pe/institucion/caral/noticias/619275-conoce-caral-aspero-y-vichama-con-el-programa-viajes-culturales"
+  },
+  {
+    "id": 8,
+    "capitulos": [
+      4,
+      5,
+      6
+    ],
+    "tipo": "Lectura",
+    "titulo": "100 años de Chavín de Huántar",
+    "fuente": "Ministerio de Cultura",
+    "uso": "Contrastar interpretaciones sobre el Formativo.",
+    "licencia": "Solo consulta · derechos por verificar",
+    "url": "https://repositorio.cultura.gob.pe/backend/api/core/bitstreams/7b3d6991-99ad-4241-85c0-9ad74bc0c240/content"
+  },
+  {
+    "id": 9,
+    "capitulos": [
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "tipo": "Lectura",
+    "titulo": "Economía prehispánica",
+    "fuente": "BCRP",
+    "uso": "Estudiar producción e intercambio en diferentes regiones.",
+    "licencia": "Solo consulta · derechos por verificar",
+    "url": "https://www.bcrp.gob.pe/docs/Publicaciones/libros/historia/economia/1-economia-prehispanica.pdf"
+  },
+  {
+    "id": 10,
+    "capitulos": [
+      4,
+      6,
+      7
+    ],
+    "tipo": "Lectura",
+    "titulo": "Patrimonio mundial del Perú",
+    "fuente": "UNESCO",
+    "uso": "Consultar fichas de sitios y criterios de inscripción.",
+    "licencia": "Solo consulta · derechos por verificar",
+    "url": "https://whc.unesco.org/en/statesparties/pe"
+  },
+  {
+    "id": 11,
+    "capitulos": [
+      6
+    ],
+    "tipo": "Lectura",
+    "titulo": "Arte recuay",
+    "fuente": "The Met",
+    "uso": "Analizar iconografía y cultura material.",
+    "licencia": "Solo consulta · derechos por verificar",
+    "url": "https://www.metmuseum.org/it/essays/the-art-of-the-recuay"
+  },
+  {
+    "id": 12,
+    "capitulos": [
+      6
+    ],
+    "tipo": "Lectura",
+    "titulo": "El arte imperial wari",
+    "fuente": "The Met",
+    "uso": "Comparar técnicas, materiales y expansión.",
+    "licencia": "Solo consulta · derechos por verificar",
+    "url": "https://www.metmuseum.org/es/essays/el-arte-imperial-wari"
+  },
+  {
+    "id": 13,
+    "capitulos": [
+      1,
+      7,
+      9
+    ],
+    "tipo": "Lectura",
+    "titulo": "El buen gobierno de los incas en Cieza de León",
+    "fuente": "IFEA",
+    "uso": "Examinar la perspectiva del cronista.",
+    "licencia": "Solo consulta · derechos por verificar",
+    "url": "https://books.openedition.org/ifea/14831"
+  },
+  {
+    "id": 14,
+    "capitulos": [
+      7,
+      9
+    ],
+    "tipo": "Lectura",
+    "titulo": "Andes centrales y meridionales de 1400 a 1600",
+    "fuente": "The Met",
+    "uso": "Contrastar cronologías a ambos lados de la conquista.",
+    "licencia": "Solo consulta · derechos por verificar",
+    "url": "https://www.metmuseum.org/es/toah/ht/08/sanc.html"
+  },
+  {
+    "id": 15,
+    "capitulos": [
+      8
+    ],
+    "tipo": "Lectura",
+    "titulo": "Mayapán",
+    "fuente": "INAH",
+    "uso": "Contextualizar el mundo maya. Complementa el salto de la p. 138.",
+    "licencia": "Solo consulta · derechos por verificar",
+    "url": "https://lugares.inah.gob.mx/es/node/4439"
+  },
+  {
+    "id": 16,
+    "capitulos": [
+      8
+    ],
+    "tipo": "Lectura",
+    "titulo": "Balsa muisca",
+    "fuente": "Banco de la República de Colombia",
+    "uso": "Distinguir el área andina colombiana de Mesoamérica.",
+    "licencia": "Solo consulta · derechos por verificar",
+    "url": "https://enciclopedia.banrepcultural.org/index.php?title=Balsa_muisca"
+  },
+  {
+    "id": 17,
+    "capitulos": [
+      8
+    ],
+    "tipo": "Lectura",
+    "titulo": "Figura votiva",
+    "fuente": "Banco de la República de Colombia",
+    "uso": "Comparar el catálogo arqueológico con la interpretación del ritual.",
+    "licencia": "Solo consulta · derechos por verificar",
+    "url": "https://colecciones.banrepcultural.org/en/document/arqueologia/63a069065d96b8790f2a628c"
+  },
+  {
+    "id": 18,
+    "capitulos": [
+      9,
+      10
+    ],
+    "tipo": "Lectura",
+    "titulo": "De Manco Inca a Túpac Amaru I",
+    "fuente": "Universidad Nacional de Educación",
+    "uso": "Reconstruir la resistencia de Vilcabamba.",
+    "licencia": "Solo consulta · derechos por verificar",
+    "url": "https://repositorio.une.edu.pe/items/8e93755c-a2f6-48e2-89d8-b9f2515fb78a"
+  },
+  {
+    "id": 19,
+    "capitulos": [
+      9,
+      11
+    ],
+    "tipo": "Lectura",
+    "titulo": "Cieza de León, Guerras civiles del Perú I",
+    "fuente": "Biblioteca Virtual Miguel de Cervantes",
+    "uso": "Leer la crónica de la guerra de las Salinas.",
+    "licencia": "Solo consulta · derechos por verificar",
+    "url": "https://www.cervantesvirtual.com/obra/guerras-civiles-del-peru-tomo-primero--0/"
+  },
+  {
+    "id": 20,
+    "capitulos": [
+      11,
+      12
+    ],
+    "tipo": "Lectura",
+    "titulo": "Economía colonial temprana",
+    "fuente": "BCRP",
+    "uso": "Analizar trabajo, minería y tributo.",
+    "licencia": "Solo consulta · derechos por verificar",
+    "url": "https://www.bcrp.gob.pe/docs/Publicaciones/libros/historia/economia/2-economia-colonial-temprano.pdf"
+  },
+  {
+    "id": 21,
+    "capitulos": [
+      12,
+      13,
+      14
+    ],
+    "tipo": "Lectura",
+    "titulo": "Economía colonial tardía",
+    "fuente": "BCRP",
+    "uso": "Contrastar fiscalidad y reformas del siglo XVIII.",
+    "licencia": "Solo consulta · derechos por verificar",
+    "url": "https://www.bcrp.gob.pe/docs/Publicaciones/libros/historia/economia/3-economia-colonial-tardio.pdf"
+  },
+  {
+    "id": 22,
+    "capitulos": [
+      14
+    ],
+    "tipo": "Lectura",
+    "titulo": "Charles Walker, La rebelión de Túpac Amaru",
+    "fuente": "IEP",
+    "uso": "Ficha editorial. El libro completo puede requerir compra.",
+    "licencia": "Solo consulta · derechos por verificar",
+    "url": "https://fondoeditorial.iep.org.pe/producto/la-rebelion-de-tupac-amaru-tercera-edicion/"
+  },
+  {
+    "id": 23,
+    "capitulos": [
+      13,
+      15
+    ],
+    "tipo": "Lectura",
+    "titulo": "Documentos de la independencia en el Archivo de Indias",
+    "fuente": "AGN",
+    "uso": "Localizar documentación del periodo de Abascal.",
+    "licencia": "Solo consulta · derechos por verificar",
+    "url": "https://fondosdocumentales.agn.gob.pe/index.php/archivo-abascal"
+  },
+  {
+    "id": 24,
+    "capitulos": [
+      14,
+      15
+    ],
+    "tipo": "Lectura",
+    "titulo": "Huánuco en 1812",
+    "fuente": "Proyecto Bicentenario",
+    "uso": "Analizar documentos de la rebelión y sus actores.",
+    "licencia": "Solo consulta · derechos por verificar",
+    "url": "https://repositorio.bicentenario.gob.pe/bitstream/handle/20.500.12934/119/CDIP%203%20Conspiraciones%20y%20rebeliones%205%20Hu%C3%A1nuco%201812.pdf?isAllowed=y&sequence=3"
+  },
+  {
+    "id": 25,
+    "capitulos": [
+      15
+    ],
+    "tipo": "Lectura",
+    "titulo": "Narrativas históricas sobre la independencia del Perú",
+    "fuente": "Proyecto Bicentenario",
+    "uso": "Comparar interpretaciones historiográficas.",
+    "licencia": "Solo consulta · derechos por verificar",
+    "url": "https://repositorio.bicentenario.gob.pe/bitstream/handle/20.500.12934/11073/Narrativas%20hist%C3%B3ricas%20sobre%20la%20Independencia%20del%20Per%C3%BA-libro.pdf?isAllowed=y&sequence=1"
+  },
+  {
+    "id": 26,
+    "capitulos": [
+      15
+    ],
+    "tipo": "Lectura",
+    "titulo": "Nuevas miradas a las independencias",
+    "fuente": "Proyecto Bicentenario",
+    "uso": "Estudiar actores, procesos e instituciones.",
+    "licencia": "Solo consulta · derechos por verificar",
+    "url": "https://repositorio.bicentenario.gob.pe/bitstream/handle/20.500.12934/7206/LDI_Nuevas%20miradas%20a%20las%20independencias.%20Actores%2C%20procesos%20e%20instituciones.pdf?isAllowed=y&sequence=1"
+  },
+  {
+    "id": 27,
+    "capitulos": [
+      16
+    ],
+    "tipo": "Lectura",
+    "titulo": "Constituciones del Perú",
+    "fuente": "Congreso del Perú",
+    "uso": "Comparar ciudadanía y poderes del Estado por año.",
+    "licencia": "Solo consulta · derechos por verificar",
+    "url": "https://leyes.congreso.gob.pe/constituciones.aspx"
+  },
+  {
+    "id": 28,
+    "capitulos": [
+      16
+    ],
+    "tipo": "Lectura",
+    "titulo": "Informe final",
+    "fuente": "CVR",
+    "uso": "Investigar el conflicto armado interno de 1980 a 2000.",
+    "licencia": "Solo consulta · derechos por verificar",
+    "url": "https://www.cverdad.org.pe/ifinal/"
+  },
+  {
+    "id": 29,
+    "capitulos": [
+      16
+    ],
+    "tipo": "Lectura",
+    "titulo": "Conclusiones generales",
+    "fuente": "CVR",
+    "uso": "Contrastar síntesis con los tomos del informe.",
+    "licencia": "Solo consulta · derechos por verificar",
+    "url": "https://www.cverdad.org.pe/ifinal/pdf/TOMO%20VIII/CONCLUSIONES%20GENERALES.pdf"
+  },
+  {
+    "id": 30,
+    "capitulos": [
+      12,
+      13
+    ],
+    "tipo": "Archivo visual",
+    "titulo": "Plano del puerto del Callao de 1744",
+    "fuente": "Library of Congress",
+    "uso": "Comparar defensas y rutas marítimas.",
+    "licencia": "Solo consulta · derechos por verificar",
+    "url": "https://www.loc.gov/item/90682890/"
+  },
+  {
+    "id": 31,
+    "capitulos": [
+      16
+    ],
+    "tipo": "Archivo visual",
+    "titulo": "Lima, esquina de Bodegones",
+    "fuente": "Biblioteca Nacional del Perú",
+    "uso": "Estudiar el paisaje urbano.",
+    "licencia": "Solo consulta · derechos por verificar",
+    "url": "https://bibliotecadigital.bnp.gob.pe/items/6ca2ba7a-1f89-4261-aa04-1113affc9854"
+  },
+  {
+    "id": 32,
+    "capitulos": [
+      16
+    ],
+    "tipo": "Archivo visual",
+    "titulo": "Retrato de hombre acompañado de una mujer",
+    "fuente": "Biblioteca Nacional del Perú",
+    "uso": "Analizar fotografía de estudio e indumentaria.",
+    "licencia": "Solo consulta · derechos por verificar",
+    "url": "https://bibliotecadigital.bnp.gob.pe/items/6e98f7bd-170e-4402-8a92-dd95dc687032?origin=internal"
+  },
+  {
+    "id": 33,
+    "capitulos": [
+      1,
+      15
+    ],
+    "tipo": "Imagen",
+    "titulo": "Acta de Independencia",
+    "fuente": "Manuel Pérez de Tudela · Wikimedia Commons",
+    "uso": "Comparar el documento con la pintura conmemorativa.",
+    "licencia": "Dominio público según ficha",
+    "url": "https://commons.wikimedia.org/wiki/File%3AActa_de_Independencia_Peru.jpg"
+  },
+  {
+    "id": 34,
+    "capitulos": [
+      2
+    ],
+    "tipo": "Imagen",
+    "titulo": "Mapa batimétrico de Beringia",
+    "fuente": "Autor desconocido · Wikimedia Commons",
+    "uso": "Mostrar el relieve submarino sin inferir una ruta única.",
+    "licencia": "Dominio público según ficha",
+    "url": "https://commons.wikimedia.org/wiki/File%3ABeringia-Map_Bathymetry_web72_final.png"
+  },
+  {
+    "id": 35,
+    "capitulos": [
+      3
+    ],
+    "tipo": "Imagen",
+    "titulo": "Pintura rupestre de Lauricocha",
+    "fuente": "Simon chara · Wikimedia Commons",
+    "uso": "Examinar figuras y evitar atribuir una fecha sin estudio.",
+    "licencia": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File%3APintura_rupestre_Lauricocha.jpg"
+  },
+  {
+    "id": 36,
+    "capitulos": [
+      3
+    ],
+    "tipo": "Imagen",
+    "titulo": "Pirámide de Caral",
+    "fuente": "Mayhely Aida · Wikimedia Commons",
+    "uso": "Observar la arquitectura monumental.",
+    "licencia": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File%3APir%C3%A1mide_de_Caral.jpg"
+  },
+  {
+    "id": 37,
+    "capitulos": [
+      4,
+      5
+    ],
+    "tipo": "Imagen",
+    "titulo": "Botella de asa estribo",
+    "fuente": "Cupisnique · The Met",
+    "uso": "Comparar formas cerámicas tempranas.",
+    "licencia": "CC0",
+    "url": "https://www.metmuseum.org/art/collection/search/310496"
+  },
+  {
+    "id": 38,
+    "capitulos": [
+      4,
+      5
+    ],
+    "tipo": "Imagen",
+    "titulo": "Vaso ceremonial",
+    "fuente": "Cupisnique o Chavín · The Met",
+    "uso": "Conservar la atribución cultural incierta de la ficha.",
+    "licencia": "CC0",
+    "url": "https://www.metmuseum.org/art/collection/search/316818"
+  },
+  {
+    "id": 39,
+    "capitulos": [
+      4,
+      6
+    ],
+    "tipo": "Imagen",
+    "titulo": "Cabeza clava de Chavín",
+    "fuente": "Ctrl303~commonswiki, atribuido · Wikimedia Commons",
+    "uso": "Identificar rasgos escultóricos.",
+    "licencia": "Dominio público según ficha",
+    "url": "https://commons.wikimedia.org/wiki/File%3ACabeza_Clava_Chavin.JPG"
+  },
+  {
+    "id": 40,
+    "capitulos": [
+      6
+    ],
+    "tipo": "Imagen",
+    "titulo": "Botella de doble pico",
+    "fuente": "Paracas · The Met",
+    "uso": "Comparar forma y decoración.",
+    "licencia": "CC0",
+    "url": "https://www.metmuseum.org/art/collection/search/308455"
+  },
+  {
+    "id": 41,
+    "capitulos": [
+      6
+    ],
+    "tipo": "Imagen",
+    "titulo": "Vasija de almacenamiento",
+    "fuente": "Paracas · The Met",
+    "uso": "Estudiar usos de la cerámica.",
+    "licencia": "CC0",
+    "url": "https://www.metmuseum.org/art/collection/search/309470"
+  },
+  {
+    "id": 42,
+    "capitulos": [
+      6
+    ],
+    "tipo": "Imagen",
+    "titulo": "Vasija con dignatario",
+    "fuente": "Moche · The Met",
+    "uso": "Analizar indicadores de rango.",
+    "licencia": "CC0",
+    "url": "https://www.metmuseum.org/art/collection/search/313306"
+  },
+  {
+    "id": 43,
+    "capitulos": [
+      6
+    ],
+    "tipo": "Imagen",
+    "titulo": "Botella con embarcación",
+    "fuente": "Moche · The Met",
+    "uso": "Explorar representaciones de navegación.",
+    "licencia": "CC0",
+    "url": "https://www.metmuseum.org/art/collection/search/308511"
+  },
+  {
+    "id": 44,
+    "capitulos": [
+      6
+    ],
+    "tipo": "Imagen",
+    "titulo": "Panel de plumas",
+    "fuente": "Wari · The Met",
+    "uso": "Observar patrones y materiales.",
+    "licencia": "CC0",
+    "url": "https://www.metmuseum.org/art/collection/search/312680"
+  },
+  {
+    "id": 45,
+    "capitulos": [
+      6
+    ],
+    "tipo": "Imagen",
+    "titulo": "Botella de doble cámara",
+    "fuente": "Wari · The Met",
+    "uso": "Contrastar con las piezas paracas.",
+    "licencia": "CC0",
+    "url": "https://www.metmuseum.org/art/collection/search/309503"
+  },
+  {
+    "id": 46,
+    "capitulos": [
+      7
+    ],
+    "tipo": "Imagen",
+    "titulo": "Túnica",
+    "fuente": "Inca · The Met",
+    "uso": "Estudiar el diseño textil.",
+    "licencia": "CC0",
+    "url": "https://www.metmuseum.org/art/collection/search/319574"
+  },
+  {
+    "id": 47,
+    "capitulos": [
+      7
+    ],
+    "tipo": "Imagen",
+    "titulo": "Túnica sin mangas",
+    "fuente": "Inca · The Met",
+    "uso": "Comparar variantes de indumentaria.",
+    "licencia": "CC0",
+    "url": "https://www.metmuseum.org/art/collection/search/313324"
+  },
+  {
+    "id": 48,
+    "capitulos": [
+      7
+    ],
+    "tipo": "Imagen",
+    "titulo": "Panorama de Machu Picchu",
+    "fuente": "Brian Jeffery Beggerly · Wikimedia Commons",
+    "uso": "Relacionar terrazas, arquitectura y relieve.",
+    "licencia": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File%3AMachu_Picchu_panorama.jpg"
+  },
+  {
+    "id": 49,
+    "capitulos": [
+      8
+    ],
+    "tipo": "Imagen",
+    "titulo": "Vasija con ave acuática y jeroglíficos",
+    "fuente": "Maya · The Met",
+    "uso": "Distinguir escritura e iconografía.",
+    "licencia": "CC0",
+    "url": "https://www.metmuseum.org/art/collection/search/761272"
+  },
+  {
+    "id": 50,
+    "capitulos": [
+      8
+    ],
+    "tipo": "Imagen",
+    "titulo": "Vasija con deidades",
+    "fuente": "Maya · The Met",
+    "uso": "Comparar escenas religiosas.",
+    "licencia": "CC0",
+    "url": "https://www.metmuseum.org/art/collection/search/313315"
+  },
+  {
+    "id": 51,
+    "capitulos": [
+      8
+    ],
+    "tipo": "Imagen",
+    "titulo": "Chicomecóatl",
+    "fuente": "Mexica · The Met",
+    "uso": "Relacionar agricultura y religión.",
+    "licencia": "CC0",
+    "url": "https://www.metmuseum.org/art/collection/search/307642"
+  },
+  {
+    "id": 52,
+    "capitulos": [
+      8
+    ],
+    "tipo": "Imagen",
+    "titulo": "Cabeza de una deidad del agua",
+    "fuente": "Mexica · The Met",
+    "uso": "Comparar atributos de divinidades.",
+    "licencia": "CC0",
+    "url": "https://www.metmuseum.org/art/collection/search/307640"
+  },
+  {
+    "id": 53,
+    "capitulos": [
+      9
+    ],
+    "tipo": "Imagen",
+    "titulo": "Muerte de Atahualpa",
+    "fuente": "Guamán Poma de Ayala · Wikimedia Commons",
+    "uso": "Contrastar la representación posterior con las crónicas.",
+    "licencia": "Dominio público según ficha",
+    "url": "https://commons.wikimedia.org/wiki/File%3AGuamanPomadeAyala-MuertedeAtagualpaInca.jpg"
+  },
+  {
+    "id": 54,
+    "capitulos": [
+      10
+    ],
+    "tipo": "Imagen",
+    "titulo": "Manco Inca",
+    "fuente": "Guamán Poma de Ayala · Wikimedia Commons",
+    "uso": "Analizar la perspectiva del cronista.",
+    "licencia": "Dominio público según ficha",
+    "url": "https://commons.wikimedia.org/wiki/File%3AGuaman_Poma_de_Ayala_-_Manco_Inca.jpg"
+  },
+  {
+    "id": 55,
+    "capitulos": [
+      11
+    ],
+    "tipo": "Imagen",
+    "titulo": "Batalla de las Salinas",
+    "fuente": "Ver ficha de autoría · Wikimedia Commons",
+    "uso": "Comparar la escena con Cieza de León.",
+    "licencia": "Dominio público según ficha",
+    "url": "https://commons.wikimedia.org/wiki/File%3ABatalla_de_las_Salinas.jpg"
+  },
+  {
+    "id": 56,
+    "capitulos": [
+      12
+    ],
+    "tipo": "Imagen",
+    "titulo": "Nuestra Señora de Valvanera",
+    "fuente": "Escuela cusqueña · The Met",
+    "uso": "Analizar devoción y pintura virreinal.",
+    "licencia": "CC0",
+    "url": "https://www.metmuseum.org/art/collection/search/764091"
+  },
+  {
+    "id": 57,
+    "capitulos": [
+      12
+    ],
+    "tipo": "Imagen",
+    "titulo": "Nuestra Señora de Guápulo",
+    "fuente": "Pintor cusqueño · The Met",
+    "uso": "Comparar indumentaria y símbolos.",
+    "licencia": "CC0",
+    "url": "https://www.metmuseum.org/art/collection/search/437271"
+  },
+  {
+    "id": 58,
+    "capitulos": [
+      12,
+      13
+    ],
+    "tipo": "Imagen",
+    "titulo": "Plano del Reino del Perú de 1796",
+    "fuente": "Andrés Baleato · Wikimedia Commons",
+    "uso": "Versión recortada y girada. Comparar límites históricos.",
+    "licencia": "Dominio público según ficha",
+    "url": "https://commons.wikimedia.org/wiki/File%3APlano_general_del_Reyno_del_Per%C3%BA_en_la_America_Meridional_de_Andr%C3%A9s_Baleato_%281796%29_%28recortado_y_rotado%29.jpg"
+  },
+  {
+    "id": 59,
+    "capitulos": [
+      14
+    ],
+    "tipo": "Imagen",
+    "titulo": "Acuarela de Túpac Amaru II",
+    "fuente": "Anónimo · Wikimedia Commons",
+    "uso": "Presentar como representación, sin asumir retrato del natural.",
+    "licencia": "Dominio público según ficha",
+    "url": "https://commons.wikimedia.org/wiki/File%3AAcuarela_de_T%C3%BApac_Amaru_II_crop.jpg"
+  },
+  {
+    "id": 60,
+    "capitulos": [
+      15
+    ],
+    "tipo": "Imagen",
+    "titulo": "Proclamación de la independencia",
+    "fuente": "Juan Lepiani · Wikimedia Commons",
+    "uso": "Distinguir la recreación pictórica del acta.",
+    "licencia": "Dominio público según ficha",
+    "url": "https://commons.wikimedia.org/wiki/File%3AProclamaci%C3%B3n_de_la_Independencia_del_Per%C3%BA_-_Juan_Lepiani.jpg"
+  },
+  {
+    "id": 61,
+    "capitulos": [
+      16
+    ],
+    "tipo": "Imagen",
+    "titulo": "Batalla de Arica",
+    "fuente": "Juan Lepiani · Wikimedia Commons",
+    "uso": "Examinar la memoria visual de la guerra del Pacífico.",
+    "licencia": "Dominio público según ficha",
+    "url": "https://commons.wikimedia.org/wiki/File%3ABatalla_de_Arica.jpg"
+  },
+  {
+    "id": 62,
+    "capitulos": [
+      16
+    ],
+    "tipo": "Imagen",
+    "titulo": "Claustro de La Merced, Cusco, 1920",
+    "fuente": "Ver ficha de autoría · Wikimedia Commons",
+    "uso": "Comparar patrimonio colonial y fotografía republicana.",
+    "licencia": "Dominio público según ficha",
+    "url": "https://commons.wikimedia.org/wiki/File%3AMain_cloister_of_the_Basilica_of_La_Merced%2C_Cusco%2C_Peru%2C_1920.jpg"
+  }
+]
