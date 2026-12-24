@@ -47,7 +47,148 @@ html{scroll-padding-top:12px}body{--red:#982a39;--border:#e2e2dc;color:#182f3e;f
 }
 @media(max-width:366px){#tabs{grid-template-columns:repeat(2,1fr)}}
 @media print{#tabs,.atlas-heading button,.selectors{display:none}}
-</style></head><body><header id="inicio"><a class="brand" href="#periodizacion"><b>PERÚ / HISTORIA</b></a><input type="search" id="q" placeholder="Buscar hitos, presidentes o fechas" aria-label="Buscar en todas las etapas"><button id="saved" data-go="guardadas">★ Mis fichas</button></header><div id="notice" role="status"></div><main><nav id="tabs" aria-label="Etapas históricas"></nav><div id="page"></div><noscript>Activa JavaScript para consultar las fichas interactivas.</noscript></main><footer><a href="#referencias">Referencias bibliográficas</a>Edición del 23 de diciembre de 2026<a href="#inicio" onclick="window.scrollTo(0,0);return false">Volver al inicio ↑</a></footer><script>const DATA={
+</style><style>
+body{--red:#942339;--ink:#172f38;--border:#e1e5e4;color:var(--ink);background:white}
+body:before,header b:before{display:none}
+header,main,footer{width:min(91%,1280px)}
+header{display:grid;grid-template-columns:1fr minmax(260px,460px) 1fr;gap:26px;padding:19px 0}
+header .brand{display:flex;align-items:center;gap:10px;font:700 20px Georgia,serif;color:var(--ink);letter-spacing:.075em;text-transform:uppercase;white-space:nowrap}
+.brand i{font-style:normal;color:#b28c52;font-weight:400}.brand svg{color:var(--red);flex:none}
+.headlinks,.headlinks a,.headlinks button,.searchbox{display:flex;align-items:center}
+.headlinks{justify-content:end;gap:20px}
+.headlinks a,.headlinks #saved{gap:7px;padding:9px 0;font:600 14px/1.3 'Segoe UI',sans-serif;white-space:nowrap;color:var(--ink);text-decoration:none;border:0}
+.headlinks a:hover,.headlinks #saved:hover{background:white;color:var(--red)}
+.headlinks svg{height:20px;width:20px;fill:none;stroke:var(--red);stroke-width:1.7;stroke-linejoin:round;stroke-linecap:round}
+.searchbox{border:1px solid #e2e6e6;border-radius:26px;padding:0 15px;gap:9px;color:#667a80;background:#f7f8f7}
+.searchbox #q{padding:11px 0;border:0;border-radius:0;box-shadow:none;background:none;outline:none;margin:0;font:15px/1.4 'Segoe UI',sans-serif;min-width:0;max-width:none}
+.searchbox:focus-within{outline:2px solid #b48b59}
+#tabs{margin-bottom:24px}
+#tabs button{padding:13px 8px;font-size:15px}
+#panorama{position:relative;isolation:isolate;border-radius:14px;overflow:hidden;display:flex;align-items:center;min-height:clamp(336px,30vw,410px);background:#18362f;color:white}
+.coverpic,.coverpic:after{position:absolute;inset:0;z-index:-1;overflow:hidden}
+.coverpic img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0;max-height:none;padding:0;border-radius:0;filter:saturate(1.13)}
+.c0 img{width:129%;max-width:none;object-position:50% 42%}
+.c2 img,.c3 img{object-position:50% 40%}
+.coverpic:after{content:'';z-index:1;background:linear-gradient(90deg,rgba(6,27,31,.93),rgba(10,33,34,.76) 27%,rgba(9,29,30,.05) 64%),linear-gradient(0deg,#071a1dc9,transparent 35%)}
+.covercopy{position:relative;padding:42px 4.6%;width:100%}
+.covercopy small{display:flex;color:#ffe2af;align-items:center;gap:13px;font:600 12px 'Segoe UI',sans-serif;letter-spacing:.19em;text-transform:uppercase}
+.covercopy small span{width:34px;height:2px;background:#e4b46a}
+#page #panorama h1{color:white;font:normal clamp(50px,5.4vw,80px)/1.07 Georgia,serif;letter-spacing:-.053em;margin:16px 0}
+#panorama p{font-size:18px;line-height:1.52;color:#fafaf6;width:min(460px,46%);margin:0 0 26px;text-align:left;text-wrap:pretty;hyphens:none}
+.start6,.coverctrl,.coverctrl a,.line6,.line6 a,.compare6{display:flex;align-items:center;gap:10px}
+#panorama .start6{display:inline-flex;background:white;color:#1b353c;font-size:15px;font-weight:650;text-decoration:none;padding:12px 19px;border-radius:7px;gap:17px}
+.start6 svg{color:var(--red)}#panorama .start6:hover{background:#fff1d9}
+.coverctrl{position:absolute;bottom:24px;right:2.6%;gap:9px}
+.coverctrl a{color:white;gap:5px;margin-right:10px;text-decoration:none;font-weight:550;font-size:14px;text-shadow:0 1px 5px #000}
+.coverctrl a:hover,.line6 a:hover,.compare6:hover{text-decoration:underline}
+.coverctrl button{display:grid;place-items:center;width:39px;height:39px;border-radius:50%;color:white;background:#0b212460;border:1px solid #ffffffb0;padding:0}
+.coverctrl button:first-of-type svg{transform:rotate(180deg)}.coverctrl button:hover{background:white;color:#193239}
+.line6{justify-content:space-between;margin:32px 0 16px}
+#page .line6 h2{font:normal clamp(29px,2.65vw,38px)/1.15 Georgia,serif;letter-spacing:-.035em;margin:0}
+.line6 a,.compare6{font-weight:600;font-size:15px;color:var(--red);text-decoration:none}
+.epochs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.epochs a{border:1px solid #dfe3df;border-radius:10px;color:var(--ink);text-decoration:none;overflow:hidden;position:relative;box-shadow:0 3px 6px #17353406}
+.crop{height:clamp(110px,10vw,148px);overflow:hidden;background:#edece6}
+#page .crop img{display:block;width:100%;height:100%;max-height:none;padding:0;object-fit:cover;transition:transform .35s ease;border-radius:0}
+#page .epochs a:hover img{transform:scale(1.045)}.epochs a:hover{border-color:#b8a184}
+.epochs a>div+div{padding:15px 33px 17px 16px}
+.epochs a small{font-size:12px;display:block;letter-spacing:.03em;font-weight:600;line-height:1.35;text-transform:none}
+.epochs strong{font:normal clamp(20px,1.69vw,26px)/1.12 Georgia;display:block;letter-spacing:-.035em;margin-top:6px}
+.epochs svg{position:absolute;bottom:17px;right:12px;color:var(--red)}
+.routes{margin:30px 0 44px;border-color:#e5e1d9}.routes a{font-size:14px}.routes strong{font-size:32px}
+.authors6{display:flex;flex-wrap:wrap;gap:6px 24px;padding:8px 0;border-bottom:1px solid var(--border);margin:0 0 26px}
+.authors6 button{border:0;border-radius:0;background:white;color:var(--ink);padding:8px 0;line-height:1.4}
+.authors6 button[aria-pressed=true],.authors6 button:hover{color:var(--red);box-shadow:inset 0 -2px currentColor}
+#viewer{width:min(1100px,96vw);padding:12px 18px;border:none;border-radius:10px;background:#102327;color:white;max-height:96dvh}#viewer::backdrop{background:#071519d9}
+.lightbar{display:flex;gap:20px;justify-content:flex-end}.lightbar button{background:none;color:white;border:none;padding:7px}
+#photoStage{max-height:70vh;overflow:auto;text-align:center}#photoStage img{width:100%;max-height:69vh;object-fit:contain;display:block;margin:auto;background:none}
+#photoStage.enlarge img{width:max(165%,980px);max-width:none;height:auto;max-height:none;cursor:zoom-out}
+#photoCaption{font-size:14px;padding:10px 2px;line-height:1.6;overflow-wrap:anywhere}#photoCaption a{color:#f4d9b0}
+figure>a{position:relative;display:block;cursor:zoom-in}
+figure>a:has(img:not([hidden])):after{content:'⤢';display:grid;place-items:center;position:absolute;bottom:10px;right:10px;line-height:1;color:white;background:#0f2932d9;width:32px;height:32px;font-size:23px;border-radius:50%}
+#page .pair figure img,#page .overview figure img,.match6 figure img{border-radius:8px;object-fit:contain;background:#f5f4ef;padding:8px}
+#page .single6 .reading>.pair{grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:5%}
+#page .single6 .reading>.pair figure img{max-height:430px;min-height:220px;height:auto}
+#page .single6 h1{font-size:clamp(34px,4.3vw,60px);line-height:1.1;letter-spacing:-.04em;margin:10px 0 25px}
+.single6,.epochRows,.filters6,.total6{max-width:1050px;margin-inline:auto}
+.crumbs{font-size:15px;color:#657679;margin:12px 0 22px}.crumbs a{color:#385a63}
+.neighbors{display:grid;grid-template-columns:1fr 1fr;gap:8%;border-top:1px solid var(--border);padding:25px 0}
+.neighbors a{font:normal 22px/1.25 Georgia;color:var(--ink);text-decoration:none}
+.neighbors a:last-child{text-align:right}.neighbors small{display:block;font:600 13px 'Segoe UI',sans-serif;margin-bottom:6px}.neighbors a:hover{color:var(--red)}
+.compare6{display:inline-flex;margin:0 0 16px}
+.match6 figure img{height:265px;width:100%}.match6 figure{margin-top:16px}
+.filters6{display:grid;grid-template-columns:1fr 1.6fr;gap:18px;margin-top:28px}
+.filters6 label,.find6{display:block;font-weight:600;font-size:14px}
+.filters6 input,.filters6 select,#findGov{display:block;width:100%;font:normal 16px 'Segoe UI', sans-serif;height:46px;margin:5px 0}
+.total6{padding:12px 0 5px;font-size:15px;color:#657679}
+#page .epochRows h2{margin:18px 0 16px;font-size:32px}
+.epochRows ul{padding:0 0 24px 18px;margin:0}
+.epochRows li{margin:0;border-top:1px solid var(--border);text-align:left;hyphens:none}
+.epochRows li a{display:grid;grid-template-columns:195px auto 26px;align-items:center;gap:18px;padding:14px 12px;color:var(--ink);text-decoration:none;line-height:1.4}
+.epochRows a:hover,.govlist li:hover{background:#faf7f2}
+.epochRows span{font-size:15px;color:var(--red);font-weight:600}
+.epochRows b{font-size:18px;font-weight:600}.epochRows em{display:block;font-size:14px;font-style:normal;color:#53666c;margin-top:3px}
+#page .govlist li{list-style:none;position:relative;margin:0;padding:14px 10px 14px 84px;border-top:1px solid var(--border);min-height:99px}
+#page .govlist li img{position:absolute;left:7px;top:17px;border-radius:5px;width:60px;height:72px;padding:0;object-fit:cover;object-position:50% 22%;background:#eeeae5}
+#page .govlist li p{margin:3px 0 0}
+#page .govlist a:after{content:'';position:absolute;inset:0}
+#page .govlist a{text-align:left}
+@media(max-width:1090px){header{grid-template-columns:auto 1fr auto;gap:16px}.headlinks{gap:12px}header .brand{font-size:17px}.epochs{gap:12px}.epochs a>div+div{padding:12px}.epochs svg{display:none}#tabs button{font-size:14px;padding:12px 3px}#panorama p{font-size:17px}}
+@media(max-width:900px){header{grid-template-columns:1fr auto;gap:10px;padding:12px 0}.searchbox{grid-row:2;grid-column:1/-1}.searchbox #q{font-size:16px;padding:8px 0}#tabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-bottom:15px}#tabs button{font-size:14px;padding:9px 0}.epochs{grid-template-columns:1fr 1fr}.epochs svg{display:block}.epochs a>div+div{padding-right:35px}.coverctrl{bottom:16px}.covercopy{padding:35px 4.5% 65px}#panorama p{width:58%}.c0 img{width:120%}.coverpic:after{background:linear-gradient(90deg,#081e23d9,transparent),linear-gradient(0deg,#07191dcf,transparent 62%)}}
+@media(max-width:680px){
+header,main,footer{width:92%}header .brand{font-size:14px;gap:6px;letter-spacing:.035em}.brand svg{width:30px;height:30px}
+.headlinks a,.headlinks #saved{font-size:12px;gap:3px}.headlinks svg{height:16px;width:16px}.headlinks a svg{display:none}.headlinks{gap:10px}
+#tabs button{font-size:clamp(12px,3.12vw,14px);padding:8px 0}#panorama{align-items:flex-end;border-radius:10px;min-height:380px}
+.covercopy{padding:100px 20px 67px}#page #panorama h1{font-size:clamp(33px,9.7vw,51px);margin:10px 0 12px}
+.covercopy small{font-size:10px}.covercopy small span{width:20px}
+#panorama p{width:100%;margin-bottom:16px;font-size:15px;line-height:1.43}
+#panorama .start6{padding:10px 14px;font-size:14px}
+.coverctrl{left:20px;right:16px;bottom:14px;gap:8px}.coverctrl a{margin-right:auto;font-size:12px;line-height:1.3}.coverctrl button{height:34px;width:34px;flex:none}
+.c0 img{width:100%;object-position:56% 50%}.coverpic:after{background:linear-gradient(0deg,#071c22f7 1%,#0a2024c7 41%,#10282c30 86%,transparent)}
+.line6{margin:23px 0 12px;align-items:baseline;flex-wrap:wrap;gap:6px}#page .line6 h2{font-size:26px}.line6 a{font-size:13px;gap:6px}.line6 a svg{width:15px;height:15px}
+.epochs{gap:10px}.crop{height:94px}.epochs a>div+div{padding:10px 9px 12px}.epochs a small{font-size:11px}.epochs strong{font-size:20px}.epochs svg{display:none}
+.routes{margin:22px 0 34px}.routes a{font-size:13px}.routes strong{font-size:25px}
+.filters6{grid-template-columns:1fr;gap:6px;margin-top:16px}.epochRows li a{grid-template-columns:1fr 20px;gap:4px;padding:11px 5px}.epochRows svg{grid-column:2;grid-row:1/3}.epochRows span{font-size:14px}.epochRows b{font-size:16px}.neighbors a{font-size:17px}.authors6{gap:4px 17px}.authors6 button{font-size:14px}
+#page .single6 .reading>.pair{display:block}#page .single6 .reading>.pair figure img{max-height:335px}
+#page .govlist li{padding-left:61px}#page .govlist li img{left:2px;width:48px;height:60px}
+}
+@media(max-width:380px){header .brand{font-size:12px}.brand svg{width:23px}header{gap:6px}.headlinks{gap:8px}#tabs{grid-template-columns:repeat(2,1fr)}}
+@media(prefers-reduced-motion:reduce){#page .crop img{transition:none}}
+@media print{#panorama,header,#tabs,.epochs,.authors6,.line6,.neighbors,.headlinks,.filters6,figure>a:after{display:none!important}}
+
+#page .govlist li img,#page .crop img,#photoStage img{min-height:0}
+#photoStage img{cursor:zoom-in}
+#page .govlist li{min-height:107px}
+.pairChoices{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:22px 0}
+.pairChoices label{min-width:0}
+.matrix{width:100%;table-layout:fixed;border-collapse:collapse}
+.matrix th,.matrix td{padding:18px;vertical-align:top;text-align:left;overflow-wrap:anywhere;line-height:1.55;border-bottom:1px solid var(--border)}
+.matrix th:first-child{width:19%;font:600 15px 'Segoe UI',sans-serif;color:var(--red)}
+.matrix thead th{background:#f8f5ef;font:normal 25px Georgia}
+.matrix td figure{margin:0;position:static}
+.matrix td figure img{height:240px;min-height:0;object-fit:contain;width:100%}
+.matrix tr:last-child td{font-size:15px}
+#page .matrix td:last-child,#page .matrix th:last-child{border-left:1px solid var(--border)}
+.credits6{margin-top:32px;padding-top:22px;border-top:1px solid var(--border);font-size:14px}
+.credits6 ul{display:grid;grid-template-columns:1fr 1fr;gap:8px 26px}#page .credits6 li{text-align:left;font-size:14px}
+@media(max-width:720px){
+.matrix,.matrix tbody,.matrix thead{display:block}
+.matrix tr{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+.matrix th:first-child{grid-column:1/-1;width:100%;font-size:13px;background:#f8f5ef;border-bottom:0;padding:7px 8px}
+.matrix tr th,.matrix tr td{font-size:15px;padding:10px 8px}
+.matrix thead th:first-child{display:none}.matrix thead tr th{font-size:20px;background:white}
+.matrix thead{position:sticky;top:0;z-index:3;border-top:1px solid var(--border)}
+.matrix td figure img{height:155px;padding:3px}
+.matrix td figcaption{font-size:12px;text-align:left}
+.matrix td .refs{font-size:12px}
+.credits6 ul{display:block}
+}
+@media(max-width:380px){header .brand span{letter-spacing:0}.headlinks #saved svg{display:none}.headlinks a,.headlinks #saved{font-size:12px}}
+</style></head><body><header id="inicio">
+<a class="brand" href="#periodizacion" aria-label="Historia del Perú, inicio"><svg width="41" height="41" viewBox="0 0 80 80" fill="currentColor" aria-hidden="true"><defs><path id="rayo" d="M35 2h10v9h6v7H41v5h-7V11h-5V6h6z"/></defs><use href="#rayo" transform="rotate(0 40 40)"/><use href="#rayo" transform="rotate(45 40 40)"/><use href="#rayo" transform="rotate(90 40 40)"/><use href="#rayo" transform="rotate(135 40 40)"/><use href="#rayo" transform="rotate(180 40 40)"/><use href="#rayo" transform="rotate(225 40 40)"/><use href="#rayo" transform="rotate(270 40 40)"/><use href="#rayo" transform="rotate(315 40 40)"/><path fill-rule="evenodd" d="M29 29h22v22H29zm6 6v10h10V35z" transform="rotate(45 40 40)"/></svg><span>Perú <i>/</i> Historia</span></a>
+<label class="searchbox"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><input id="q" type="search" aria-label="Buscar en todas las etapas" placeholder="Buscar culturas, personajes o fechas…"></label>
+<div class="headlinks"><a href="#cronologia"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h18M6 4v6m6 4v6m6-16v6"/><circle cx="6" cy="12" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="18" cy="12" r="2"/></svg>Cronología</a><button id="saved" data-go="guardadas">Mis fichas</button></div></header>
+<dialog id="viewer" aria-label="Imagen ampliada"><div class="lightbar"><button type="button" id="zoomPhoto">Ampliar</button><button type="button" id="hidePhoto">Cerrar ×</button></div><div id="photoStage"></div><div id="photoCaption"></div></dialog><div id="notice" role="status"></div><main><nav id="tabs" aria-label="Etapas históricas"></nav><div id="page"></div><noscript>Activa JavaScript para consultar las fichas interactivas.</noscript></main><footer><a href="#referencias">Referencias bibliográficas</a>Edición del 23 de diciembre de 2026<a href="#inicio" onclick="window.scrollTo(0,0);return false">Volver al inicio ↑</a></footer><script>const DATA={
  "records": [
   {
    "tab": 1,
@@ -289,14 +430,14 @@ html{scroll-padding-top:12px}body{--red:#982a39;--border:#e2e2dc;color:#182f3e;f
    "tab": 1,
    "g": "Culturas regionales tempranas",
    "h": "Costa sur",
-   "d": "200 a. C. – 100 d. C. · pieza ilustrada",
+   "d": "700 a. C. – 200 d. C. · tradición textil",
    "p": "66-69",
    "title": "Paracas deja su huella en la costa sur",
    "b": "Las comunidades de la península de Paracas envolvían a sus muertos en sucesivas capas de textiles.",
    "c": "La cerámica conserva otras pistas del trabajo artesanal. Esta botella tiene dos picos unidos por un puente.",
    "f": "En 1927, el equipo de Tello encontró más de 400 fardos funerarios en Wari Kayan.",
    "n": "En la década de 1920, Julio C. Tello y su equipo abrieron fardos funerarios. Al retirar las envolturas aparecieron mantos bordados que el clima seco había conservado durante siglos.",
-   "visual": "<figure><a href=\"https://images.metmuseum.org/CRDImages/ao/web-large/DP234684.jpg\"><img loading=\"lazy\" src=\"https://images.metmuseum.org/CRDImages/ao/web-large/DP234684.jpg\" alt=\"Botella de doble pico\" onerror=\"this.onerror=()=>this.hidden=true;this.src=this.parentElement.href\"></a><figcaption><a href=\"https://www.metmuseum.org/art/collection/search/308455\">Botella de doble pico</a> · Paracas · The Met · CC0</figcaption></figure>",
+   "visual": "<figure><a href=\"https://images.metmuseum.org/CRDImages/ao/web-large/DP234684.jpg\"><img loading=\"lazy\" src=\"https://images.metmuseum.org/CRDImages/ao/web-large/DP234684.jpg\" alt=\"Botella de doble pico\" onerror=\"this.onerror=()=>this.hidden=true;this.src=this.parentElement.href\"></a><figcaption><a href=\"https://www.metmuseum.org/art/collection/search/308455\">Botella de doble pico</a> · 200 a. C. – 100 d. C. · Paracas · The Met · CC0</figcaption></figure>",
    "refs": [
     [
      "Economía prehispánica",
@@ -306,6 +447,11 @@ html{scroll-padding-top:12px}body{--red:#982a39;--border:#e2e2dc;color:#182f3e;f
      "Ampliar lectura ↗",
      "https://www.ccincagarcilaso.gob.pe/museo-imaginario/manto-paracas/"
     ]
+   ],
+   "cites": [
+    "Samaniego Revatta, 2019, pp. 61–64",
+    "The Metropolitan Museum of Art, s. f.-a",
+    "The Metropolitan Museum of Art, s. f.-c"
    ]
   },
   {
@@ -407,19 +553,24 @@ html{scroll-padding-top:12px}body{--red:#982a39;--border:#e2e2dc;color:#182f3e;f
    "tab": 1,
    "g": "Culturas regionales tempranas",
    "h": "Moche y Sipán",
-   "d": "Siglos I–III · pieza ilustrada",
+   "d": "Hacia 200–850 d. C. · auge regional",
    "p": "77-82",
    "title": "Los moche llevan el mar a la cerámica",
    "b": "En los valles de la costa norte, los canales permitieron cultivar tierras áridas.",
    "c": "Los ceramistas retrataron actividades de la vida cotidiana y escenas rituales.",
-   "f": "La botella de la imagen tiene casi dos mil años y conserva la silueta de una embarcación.",
+   "f": "El museo fecha la botella entre los siglos I y III. El auge de los centros regionales moche se sitúa aproximadamente entre los años 200 y 850. Las fechas describen fenómenos distintos.",
    "n": "Mira la pieza de perfil. El artista convirtió el casco de una embarcación en el cuerpo de un recipiente. Hoy podemos estudiar cómo representaba la navegación sin que se haya conservado la balsa original.",
-   "visual": "<figure><a href=\"https://images.metmuseum.org/CRDImages/ao/web-large/64.228.5.JPG\"><img loading=\"lazy\" src=\"https://images.metmuseum.org/CRDImages/ao/web-large/64.228.5.JPG\" alt=\"Botella con embarcación\" onerror=\"this.onerror=()=>this.hidden=true;this.src=this.parentElement.href\"></a><figcaption><a href=\"https://www.metmuseum.org/art/collection/search/308511\">Botella con embarcación</a> · Moche · The Met · CC0</figcaption></figure>",
+   "visual": "<figure><a href=\"https://images.metmuseum.org/CRDImages/ao/web-large/64.228.5.JPG\"><img loading=\"lazy\" src=\"https://images.metmuseum.org/CRDImages/ao/web-large/64.228.5.JPG\" alt=\"Botella con embarcación\" onerror=\"this.onerror=()=>this.hidden=true;this.src=this.parentElement.href\"></a><figcaption><a href=\"https://www.metmuseum.org/art/collection/search/308511\">Botella con embarcación</a> · Siglos I–III d. C. · Moche · The Met · CC0</figcaption></figure>",
    "refs": [
     [
      "Economía prehispánica",
      "https://www.bcrp.gob.pe/docs/Publicaciones/libros/historia/economia/1-economia-prehispanica.pdf"
     ]
+   ],
+   "cites": [
+    "Samaniego Revatta, 2019, pp. 72–77",
+    "The Metropolitan Museum of Art, s. f.-b",
+    "The Metropolitan Museum of Art, s. f.-d"
    ]
   },
   {
@@ -2168,19 +2319,24 @@ html{scroll-padding-top:12px}body{--red:#982a39;--border:#e2e2dc;color:#182f3e;f
    "tab": 4,
    "g": "Primer militarismo",
    "h": "Prosperidad falaz y guano",
-   "d": "1855–1862",
+   "d": "1856 y 1860",
    "p": "294-295",
-   "title": "Dos constituciones bajo Castilla",
-   "b": "La Carta de 1856 impulsó reformas liberales y enfrentó oposición conservadora.",
-   "c": "En 1860 se promulgó una fórmula más moderada.",
-   "f": "La Constitución de 1860 sobrevivió, con interrupciones, hasta 1920.",
-   "n": "El mismo presidente que juró la Constitución liberal terminó promulgando la que reemplazó buena parte de sus reformas.",
+   "title": "Dos constituciones y dos respuestas sobre la pena de muerte",
+   "b": "La Convención Nacional aprobó en 1856 una Constitución liberal. El artículo 16 prohibió que una ley impusiera la pena de muerte.",
+   "c": "En 1860, durante el gobierno constitucional de Castilla, el nuevo texto introdujo una excepción para el homicidio calificado.",
+   "f": "El mismo artículo, con el mismo número, permite seguir el cambio de criterio. A partir de 1860 el legislador podía admitir la pena en ese supuesto, sin que la Constitución lo obligara a aplicarla.",
+   "n": "La Constitución de 1860 siguió vigente, con interrupciones, hasta 1920. El gobierno de Castilla terminó en 1862.",
    "visual": "Ramón Castilla",
    "refs": [
     [
      "Historia republicana · BNP",
      "https://repositoriodigital.bnp.gob.pe/bnp/recursos/2/html/el-aprendizaje-de-la-libertad/8/"
     ]
+   ],
+   "cites": [
+    "Convención Nacional del Perú, 1856, art. 16",
+    "Congreso de la República del Perú, 1860, art. 16",
+    "Contreras & Cueto, 2018"
    ]
   },
   {
@@ -2432,7 +2588,7 @@ html{scroll-padding-top:12px}body{--red:#982a39;--border:#e2e2dc;color:#182f3e;f
    "cites": [
     "Samaniego Revatta, 2019, pp. 305–306",
     "Biblioteca Nacional del Perú, s. f., p. 22",
-    "Ministerio de Comercio Exterior y Turismo, s. f."
+    "Ministerio de Comercio Exterior y Turismo, s. f.-d"
    ]
   },
   {
@@ -3547,6 +3703,177 @@ html{scroll-padding-top:12px}body{--red:#982a39;--border:#e2e2dc;color:#182f3e;f
     "Proyecto Especial Bicentenario, 2023",
     "Contreras & Cueto, 2018",
     "Guardia, 2016, p. 74"
+   ]
+  },
+  {
+   "tab": 1,
+   "g": "Culturas regionales tempranas",
+   "h": "Moche y Sipán",
+   "d": "Febrero de 1987 · investigación",
+   "p": "79-81",
+   "title": "Las pistas que llevaron a Huaca Rajada",
+   "b": "La Policía recuperó objetos de oro y cobre dorado extraídos de una tumba saqueada en Lambayeque. La procedencia de las piezas orientó la intervención arqueológica.",
+   "c": "En una cámara que conservaba sus ofrendas, el equipo de Walter Alva pudo registrar dónde se encontraba cada objeto en relación con el cuerpo del Señor de Sipán.",
+   "f": "El metal de una orejera informa sobre la técnica del orfebre. Su posición junto a otras insignias permite investigar quién tenía derecho a llevarlas.",
+   "n": "En el Museo Tumbas Reales de Sipán se puede observar una reconstrucción de la cámara desde el segundo piso. La vista desde arriba permite distinguir al personaje principal de sus acompañantes.",
+   "visual": "Huaca Rajada, Lambayeque",
+   "refs": [
+    [
+     "Economía prehispánica",
+     "https://www.bcrp.gob.pe/docs/Publicaciones/libros/historia/economia/1-economia-prehispanica.pdf"
+    ]
+   ],
+   "order": 20.1,
+   "cites": [
+    "Ministerio de Comercio Exterior y Turismo, s. f.-e",
+    "Samaniego Revatta, 2019, pp. 74–76"
+   ]
+  },
+  {
+   "tab": 1,
+   "g": "Culturas regionales tempranas",
+   "h": "Costa central y sierra",
+   "d": "400–1450 d. C. · varias ocupaciones",
+   "p": "83-85",
+   "title": "Pucllana cambió de función durante mil años",
+   "b": "Entre los años 400 y 700, la sociedad Lima levantó plataformas de adobe en lo que hoy es Miraflores. Los constructores colocaban los adobes de canto, como libros en un estante.",
+   "c": "Hacia el año 850, unos 150 años después del abandono del centro ceremonial, grupos wari enterraron allí a sus muertos.",
+   "f": "Entre 1100 y 1450, los ychsma también depositaron ofrendas y entierros en el sitio.",
+   "n": "Una tumba wari hallada dentro de la huaca puede ser más reciente que los muros que la rodean. Para fechar el edificio se contrastan la cerámica, las capas del suelo y las dataciones por radiocarbono.",
+   "visual": "Huaca Pucllana",
+   "refs": [
+    [
+     "Economía prehispánica",
+     "https://www.bcrp.gob.pe/docs/Publicaciones/libros/historia/economia/1-economia-prehispanica.pdf"
+    ]
+   ],
+   "order": 21.1,
+   "cites": [
+    "Ministerio de Comercio Exterior y Turismo, s. f.-b"
+   ]
+  },
+  {
+   "tab": 1,
+   "g": "Horizonte Medio",
+   "h": "Tiahuanaco y Wari",
+   "d": "Hacia 600–1000 d. C.",
+   "p": "93-96",
+   "title": "Pikillaqta, una ciudad wari al sur de Cusco",
+   "b": "Las calles rectas separaban conjuntos de patios, plazas y edificios de planta rectangular. Los constructores unían piedras sin labrar con barro.",
+   "c": "Algunos muros alcanzan los doce metros de altura. A pie, esos muros impedían ver el interior del conjunto desde la calle.",
+   "f": "Dentro de un sector amurallado se repite un diseño distinto. Cada recinto circular mide unos cuatro metros de diámetro y tiene una sola entrada.",
+   "n": "El arqueólogo Gordon McEwan planteó que allí pudieron alojarse militares o trabajadores temporales. El tamaño y la forma de las habitaciones se pueden medir. La identidad de sus ocupantes sigue siendo una hipótesis.",
+   "visual": "Pikillaqta, región Cusco",
+   "refs": [
+    [
+     "El arte imperial wari",
+     "https://www.metmuseum.org/es/essays/el-arte-imperial-wari"
+    ],
+    [
+     "Ampliar lectura ↗",
+     "https://www.metmuseum.org/art/collection/search/312244"
+    ]
+   ],
+   "order": 26.1,
+   "cites": [
+    "Dirección Desconcentrada de Cultura de Cusco, s. f."
+   ]
+  },
+  {
+   "tab": 4,
+   "g": "Primer militarismo",
+   "h": "Castilla, la guerra civil y la Constitución de 1860",
+   "d": "5 de enero de 1855",
+   "p": "294-295",
+   "title": "La Palma pone fin al gobierno de Echenique",
+   "b": "La batalla de La Palma, en las afueras de Lima, decidió la guerra civil a favor de Ramón Castilla. José Rufino Echenique perdió la presidencia.",
+   "c": "Castilla asumió el gobierno provisional y tuvo que aplicar las dos reformas que había anunciado durante la campaña.",
+   "f": "La supresión del tributo indígena, en Ayacucho, y la abolición de la esclavitud, en Huancayo, se habían decretado en 1854. Ambas precedieron a la victoria militar.",
+   "n": "La libertad y la indemnización fueron cuestiones distintas. El decreto declaró libres a las personas esclavizadas y previó compensar a quienes hasta entonces alegaban ser sus propietarios.",
+   "visual": "Ramón Castilla",
+   "refs": [
+    [
+     "Historia republicana · BNP",
+     "https://repositoriodigital.bnp.gob.pe/bnp/recursos/2/html/el-aprendizaje-de-la-libertad/8/"
+    ]
+   ],
+   "order": 109.2,
+   "cites": [
+    "Archivo General del Congreso de la República, s. f.-b",
+    "Gobierno Provisorio del Perú, 1854"
+   ]
+  },
+  {
+   "tab": 4,
+   "g": "Primer militarismo",
+   "h": "Castilla, la guerra civil y la Constitución de 1860",
+   "d": "22 de abril de 1857",
+   "p": "294-295",
+   "title": "¿Por qué el Callao se llama Provincia Constitucional?",
+   "b": "Manuel Ignacio de Vivanco se había rebelado en Arequipa contra el gobierno de Castilla. Sus fuerzas intentaron apoderarse del puerto del Callao.",
+   "c": "Las milicias urbanas del batallón Constitución resistieron el desembarco en la desembocadura del Rímac. El combate terminó hacia las ocho de la mañana.",
+   "f": "A mediodía, la Convención Nacional ya discutía el reconocimiento a los defensores. La ley de ese mismo día cambió el nombre de la Provincia Litoral del Callao.",
+   "n": "La denominación recuerda la defensa del orden constitucional en una guerra civil. El combate contra la escuadra española ocurrió en el mismo puerto nueve años después.",
+   "visual": "Torreón del Real Felipe, Callao",
+   "refs": [
+    [
+     "Historia republicana · BNP",
+     "https://repositoriodigital.bnp.gob.pe/bnp/recursos/2/html/el-aprendizaje-de-la-libertad/8/"
+    ]
+   ],
+   "order": 109.3,
+   "cites": [
+    "Archivo General del Congreso de la República, s. f.-b",
+    "Museo del Congreso, s. f.-e"
+   ]
+  },
+  {
+   "tab": 4,
+   "g": "Primer militarismo",
+   "h": "Castilla, la guerra civil y la Constitución de 1860",
+   "d": "Noviembre de 1857 – marzo de 1858",
+   "p": "294-295",
+   "title": "Se disuelve la Convención y cae Arequipa",
+   "b": "El 2 de noviembre de 1857, el teniente coronel Pablo Arguedas disolvió la Convención Nacional en Lima. Castilla se encontraba fuera de la capital.",
+   "c": "José María Raygada presidía el Consejo de Ministros encargado del Ejecutivo. El ejército de Castilla concentraba sus esfuerzos en el sitio de Arequipa.",
+   "f": "El asalto de los días 6 y 7 de marzo de 1858 terminó con la resistencia de las fuerzas de Vivanco.",
+   "n": "Castilla condenó la disolución de la Convención, pero al volver a Lima no la reinstaló. La asamblea que había redactado la Constitución de 1856 nunca volvió a reunirse.",
+   "visual": "Toma de Arequipa en marzo de 1858",
+   "refs": [
+    [
+     "Historia republicana · BNP",
+     "https://repositoriodigital.bnp.gob.pe/bnp/recursos/2/html/el-aprendizaje-de-la-libertad/8/"
+    ]
+   ],
+   "order": 109.4,
+   "cites": [
+    "Museo del Congreso, s. f.-e",
+    "Biblioteca del Congreso de la República del Perú, s. f.-b"
+   ]
+  },
+  {
+   "tab": 4,
+   "g": "Primer militarismo",
+   "h": "Castilla, la guerra civil y la Constitución de 1860",
+   "d": "Noviembre de 1858 – enero de 1860",
+   "p": "294-295",
+   "title": "El bloqueo de Guayaquil y el tratado de Mapasingue",
+   "b": "El 4 de noviembre de 1858, la escuadra peruana inició el bloqueo de la costa ecuatoriana. Al prolongarse la crisis, Castilla viajó al norte para dirigir las operaciones.",
+   "c": "Mientras el presidente estaba en campaña, Juan Manuel del Mar quedó a cargo del Ejecutivo en Lima. A mediados de noviembre de 1859 desembarcaron tropas peruanas en Guayaquil.",
+   "f": "El Tratado de Mapasingue se firmó el 25 de enero de 1860 y puso fin a la campaña. El acuerdo fue desconocido después por ambos países.",
+   "n": "El bloqueo naval y la ocupación terrestre fueron dos fases de la campaña. Pasó más de un año entre el inicio del bloqueo y el desembarco en Guayaquil.",
+   "visual": "Guayaquil, vista contemporánea",
+   "refs": [
+    [
+     "Historia republicana · BNP",
+     "https://repositoriodigital.bnp.gob.pe/bnp/recursos/2/html/el-aprendizaje-de-la-libertad/8/"
+    ]
+   ],
+   "order": 109.5,
+   "cites": [
+    "Marina de Guerra del Perú, s. f.",
+    "Biblioteca del Congreso de la República del Perú, s. f.-b",
+    "Contreras & Cueto, 2018"
    ]
   }
  ],
@@ -5342,6 +5669,55 @@ html{scroll-padding-top:12px}body{--red:#982a39;--border:#e2e2dc;color:#182f3e;f
    "Ovruni",
    "CC BY-SA 4.0",
    "https://creativecommons.org/licenses/by-sa/4.0"
+  ],
+  "Toma de Arequipa en marzo de 1858": [
+   "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/TomadeArequipa.JPG/960px-TomadeArequipa.JPG",
+   "https://commons.wikimedia.org/wiki/File:TomadeArequipa.JPG",
+   "Autor desconocido",
+   "Public domain",
+   ""
+  ],
+  "Torreón del Real Felipe, Callao": [
+   "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Interiores_de_la_fortaleza_del_Real_Felipe.jpg/960px-Interiores_de_la_fortaleza_del_Real_Felipe.jpg",
+   "https://commons.wikimedia.org/wiki/File:Interiores_de_la_fortaleza_del_Real_Felipe.jpg",
+   "TavoPeru",
+   "CC BY-SA 4.0",
+   "https://creativecommons.org/licenses/by-sa/4.0"
+  ],
+  "Guayaquil, vista contemporánea": [
+   "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/Gye13.jpg/960px-Gye13.jpg",
+   "https://commons.wikimedia.org/wiki/File:Gye13.jpg",
+   "Yyntl",
+   "CC BY-SA 4.0",
+   "https://creativecommons.org/licenses/by-sa/4.0"
+  ],
+  "Pikillaqta, región Cusco": [
+   "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Pikillaqta_was_a_Wari_%28pre-Inca%29_ceremonial_site._The_stonework_is_much_rougher_than_at_Pisac._%2822995133933%29.jpg/960px-Pikillaqta_was_a_Wari_%28pre-Inca%29_ceremonial_site._The_stonework_is_much_rougher_than_at_Pisac._%2822995133933%29.jpg",
+   "https://commons.wikimedia.org/wiki/File:Pikillaqta_was_a_Wari_(pre-Inca)_ceremonial_site._The_stonework_is_much_rougher_than_at_Pisac._(22995133933).jpg",
+   "KimonBerlin",
+   "CC BY-SA 2.0",
+   "https://creativecommons.org/licenses/by-sa/2.0"
+  ],
+  "Huaca Rajada, Lambayeque": [
+   "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Site_of_Huaca_Rajada.jpg/960px-Site_of_Huaca_Rajada.jpg",
+   "https://commons.wikimedia.org/wiki/File:Site_of_Huaca_Rajada.jpg",
+   "Bernard Gagnon",
+   "CC BY-SA 3.0",
+   "https://creativecommons.org/licenses/by-sa/3.0"
+  ],
+  "Borde bordado con figuras que portan bastones, Paracas": [
+   "https://images.metmuseum.org/CRDImages/ao/web-large/DP-27315-001.jpg",
+   "https://www.metmuseum.org/art/collection/search/308078",
+   "The Metropolitan Museum of Art",
+   "CC0",
+   "https://creativecommons.org/publicdomain/zero/1.0/"
+  ],
+  "Botella con cabeza de zorro, Moche": [
+   "https://images.metmuseum.org/CRDImages/ao/web-large/DP-23624-001.jpg",
+   "https://www.metmuseum.org/art/collection/search/308408",
+   "The Metropolitan Museum of Art",
+   "CC0",
+   "https://creativecommons.org/publicdomain/zero/1.0/"
   ]
  },
  "list": [
@@ -6879,7 +7255,8 @@ html{scroll-padding-top:12px}body{--red:#982a39;--border:#e2e2dc;color:#182f3e;f
     ]
    ],
    "related": [
-    109
+    109,
+    177
    ],
    "more": [
     "El Código Civil de 1852 estableció reglas nacionales para propiedad, familia y contratos. Se impulsó la construcción ferroviaria entre Tacna y Arica.",
@@ -6912,7 +7289,8 @@ html{scroll-padding-top:12px}body{--red:#982a39;--border:#e2e2dc;color:#182f3e;f
     ]
    ],
    "related": [
-    109
+    109,
+    177
    ],
    "more": [
     "La autoridad delegada mantuvo la administración de la capital mientras Echenique dirigía la campaña contra los revolucionarios.",
@@ -6941,7 +7319,10 @@ html{scroll-padding-top:12px}body{--red:#982a39;--border:#e2e2dc;color:#182f3e;f
     ]
    ],
    "related": [
-    109
+    109,
+    177,
+    178,
+    110
    ],
    "more": [
     "Castilla mantuvo las medidas decretadas en campaña. La abolición de la esclavitud implicó indemnizaciones estatales a propietarios y un cambio en la situación jurídica de los libertos.",
@@ -6974,7 +7355,9 @@ html{scroll-padding-top:12px}body{--red:#982a39;--border:#e2e2dc;color:#182f3e;f
     ]
    ],
    "related": [
-    110
+    110,
+    178,
+    179
    ],
    "more": [
     "El Consejo de Ministros gestionó el Ejecutivo durante la prolongada ausencia de Castilla. La guerra civil tuvo su centro en Arequipa.",
@@ -7003,7 +7386,9 @@ html{scroll-padding-top:12px}body{--red:#982a39;--border:#e2e2dc;color:#182f3e;f
     ]
    ],
    "related": [
-    110
+    110,
+    179,
+    180
    ],
    "more": [
     "La disputa con Ecuador surgió por territorios amazónicos que Ecuador ofreció a acreedores. El Perú recurrió al bloqueo naval.",
@@ -7036,7 +7421,8 @@ html{scroll-padding-top:12px}body{--red:#982a39;--border:#e2e2dc;color:#182f3e;f
     ]
    ],
    "related": [
-    110
+    110,
+    180
    ],
    "more": [
     "El vicepresidente atendió los asuntos nacionales desde Lima mientras el presidente negociaba en territorio ecuatoriano.",
@@ -7069,7 +7455,8 @@ html{scroll-padding-top:12px}body{--red:#982a39;--border:#e2e2dc;color:#182f3e;f
     ]
    ],
    "related": [
-    110
+    110,
+    180
    ],
    "more": [
     "El acuerdo con Guillermo Franco se firmó mientras varias autoridades ecuatorianas disputaban la representación nacional.",
@@ -10868,6 +11255,44 @@ html{scroll-padding-top:12px}body{--red:#982a39;--border:#e2e2dc;color:#182f3e;f
    "source": "Marina de Guerra del Perú, s. f.; Museo del Congreso, s. f.-c",
    "group": "Defensa de Lima",
    "war": true
+  },
+  {
+   "group": "Guerra civil de 1856–1858",
+   "war": false,
+   "order": 16.1,
+   "date": "22 abr 1857",
+   "title": "Defensa del Callao de 1857",
+   "place": "Callao · desembocadura del Rímac",
+   "coord": [
+    -12.032,
+    -77.142
+   ],
+   "leaders": "Fuerzas de Vivanco y milicias urbanas del batallón Constitución",
+   "why": "Vivanco buscaba tomar el puerto que abastecía a la capital.",
+   "how": "Los rebeldes desembarcaron de madrugada. Los defensores organizaron la resistencia cerca de la desembocadura del Rímac.",
+   "after": "El intento fracasó. Ese día la Convención Nacional reconoció al Callao como Provincia Constitucional.",
+   "terrain": "El marcador señala la desembocadura actual. La línea de costa y el cauce del río han cambiado desde 1857.",
+   "pic": "Torreón del Real Felipe, Callao",
+   "source": "Archivo General del Congreso de la República, s. f.-b"
+  },
+  {
+   "group": "Guerra civil de 1856–1858",
+   "war": false,
+   "order": 16.2,
+   "date": "6–7 mar 1858",
+   "title": "Toma de Arequipa",
+   "place": "Arequipa · casco urbano",
+   "coord": [
+    -16.3988,
+    -71.5369
+   ],
+   "leaders": "Ejército de Ramón Castilla y defensores de Manuel Ignacio de Vivanco",
+   "why": "Castilla buscaba acabar con el principal foco de la rebelión conservadora.",
+   "how": "Tras el sitio, las fuerzas del gobierno entraron en la ciudad y combatieron durante dos jornadas.",
+   "after": "El 7 de marzo terminó la resistencia. Vivanco partió al exilio en Chile.",
+   "terrain": "El punto indica el centro de la ciudad. El asalto se desarrolló en varios sectores urbanos.",
+   "pic": "Toma de Arequipa en marzo de 1858",
+   "source": "Museo del Congreso, s. f.-e"
   }
  ],
  "book": [
@@ -11227,7 +11652,7 @@ html{scroll-padding-top:12px}body{--red:#982a39;--border:#e2e2dc;color:#182f3e;f
   ],
   [
    "Ministerio de Comercio Exterior y Turismo",
-   "s. f.",
+   "s. f.-a",
    "Complejo arqueológico de Kuélap. Inventario de recursos turísticos, ficha 754.",
    "https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=754"
   ],
@@ -11473,7 +11898,7 @@ html{scroll-padding-top:12px}body{--red:#982a39;--border:#e2e2dc;color:#182f3e;f
   ],
   [
    "Ministerio de Comercio Exterior y Turismo",
-   "s. f.",
+   "s. f.-b",
    "Huaca Pucllana. Inventario de recursos turísticos.",
    "https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=3271"
   ],
@@ -11485,13 +11910,13 @@ html{scroll-padding-top:12px}body{--red:#982a39;--border:#e2e2dc;color:#182f3e;f
   ],
   [
    "Ministerio de Comercio Exterior y Turismo",
-   "s. f.",
+   "s. f.-c",
    "Huaca La Centinela. Inventario de recursos turísticos.",
    "https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=241"
   ],
   [
    "Archivo General del Congreso de la República",
-   "s. f.",
+   "s. f.-a",
    "Primera Junta Gubernativa.",
    "https://www3.congreso.gob.pe/Archivo/?K=4189"
   ],
@@ -11557,7 +11982,7 @@ html{scroll-padding-top:12px}body{--red:#982a39;--border:#e2e2dc;color:#182f3e;f
   ],
   [
    "Ministerio de Comercio Exterior y Turismo",
-   "s. f.",
+   "s. f.-d",
    "Inventario de recursos turísticos. Huaripampa.",
    "https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=13035"
   ],
@@ -11674,6 +12099,60 @@ html{scroll-padding-top:12px}body{--red:#982a39;--border:#e2e2dc;color:#182f3e;f
    "2016",
    "José Carlos Mariátegui, una visión de género (2.ª ed.).",
    "https://repositoriodigital.bnp.gob.pe/bnp/recursos/2/html/jose-carlos-mariategui-una-vision-de-genero/74/"
+  ],
+  [
+   "Archivo General del Congreso de la República",
+   "s. f.-b",
+   "Provincia Constitucional del Callao. Pieza documental del mes.",
+   "https://www3.congreso.gob.pe/Archivo/?K=4192"
+  ],
+  [
+   "Museo del Congreso",
+   "s. f.-e",
+   "José Jacinto Ibarra Falcón. Biografía parlamentaria.",
+   "https://www.congreso.gob.pe/Docs/participacion/museo/congreso/files/files/jose_ibarra.pdf#page=3"
+  ],
+  [
+   "Congreso de la República del Perú",
+   "1860",
+   "Constitución Política del Perú. Artículo 16.",
+   "https://www.leyes.congreso.gob.pe/Documentos/constituciones_ordenado/CONSTIT_1860/Cons1860_TEXTO.pdf#page=2"
+  ],
+  [
+   "UNESCO",
+   "2009",
+   "Ciudad Sagrada de Caral-Supe. Lista del Patrimonio Mundial.",
+   "https://whc.unesco.org/es/list/1269/"
+  ],
+  [
+   "Ministerio de Comercio Exterior y Turismo",
+   "s. f.-e",
+   "Museo Tumbas Reales de Sipán. Ficha de inventario 2352.",
+   "https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=2352"
+  ],
+  [
+   "The Metropolitan Museum of Art",
+   "s. f.-a",
+   "Border fragment, figures with staves. Paracas, 33.149.43.",
+   "https://www.metmuseum.org/art/collection/search/308078"
+  ],
+  [
+   "The Metropolitan Museum of Art",
+   "s. f.-b",
+   "Bottle with fox head. Moche, 63.226.6.",
+   "https://www.metmuseum.org/art/collection/search/308408"
+  ],
+  [
+   "The Metropolitan Museum of Art",
+   "s. f.-c",
+   "Botella de doble pico. 200 a. C. – 100 d. C..",
+   "https://www.metmuseum.org/art/collection/search/308455"
+  ],
+  [
+   "The Metropolitan Museum of Art",
+   "s. f.-d",
+   "Botella con embarcación. Siglos I–III d. C..",
+   "https://www.metmuseum.org/art/collection/search/308511"
   ]
  ],
  "research": [
@@ -11739,7 +12218,7 @@ html{scroll-padding-top:12px}body{--red:#982a39;--border:#e2e2dc;color:#182f3e;f
    "title": "Lo que hay detrás de la muralla",
    "x": "Varios edificios descansan sobre bases circulares de piedra que llegan a dos metros de altura. En algunos aparecen frisos de rombos y zigzags.",
    "y": "La muralla destaca desde lejos, pero el análisis de los edificios interiores muestra cómo se prepararon superficies para habitar y cómo se distinguieron algunas construcciones.",
-   "cite": "Ministerio de Comercio Exterior y Turismo, s. f."
+   "cite": "Ministerio de Comercio Exterior y Turismo, s. f.-a"
   },
   {
    "r": 39,
@@ -11988,6 +12467,32 @@ html{scroll-padding-top:12px}body{--red:#982a39;--border:#e2e2dc;color:#182f3e;f
    "x": "El primer lote de vacunas de Sinopharm llegó el 7 de febrero de 2021. La aplicación al personal sanitario de primera línea empezó el 9, con profesionales de cuidados intensivos y emergencias.",
    "y": "La fecha conmemorativa recuerda la llegada de las dosis. La fecha de inicio de las inoculaciones permite reconstruir la logística que vino después.",
    "cite": "Ministerio de Salud del Perú, 2021"
+  },
+  {
+   "r": 7,
+   "g": 0,
+   "title": "¿Cuánto medía Caral?",
+   "x": "Las 626 hectáreas que registra la UNESCO corresponden al sitio arqueológico inscrito. Incluyen espacios abiertos y edificios distribuidos sobre una terraza desértica que domina el valle del Supe.",
+   "y": "Una plaza circular hundida y una plataforma elevada ofrecen puntos de vista opuestos. Quien bajaba a la plaza quedaba por debajo de los asistentes situados en los bordes. Esa diferencia ayuda a estudiar cómo se organizaban las ceremonias.",
+   "cite": "UNESCO, 2009"
+  },
+  {
+   "r": 13,
+   "g": 0,
+   "title": "El tejido que desaparece bajo el bordado",
+   "x": "Este borde de una prenda, de los siglos IV y III a. C., conserva figuras con bastones. Si amplías la imagen, verás ojos formados por círculos concéntricos y dos filas de dientes.",
+   "y": "El fondo que sostenía las puntadas era un tejido de fibra de camélido. El bordado cubre por completo la trama original. Lo que hoy vemos es la segunda capa del trabajo de los artesanos.",
+   "cite": "The Metropolitan Museum of Art, s. f.-a",
+   "art": "Borde bordado con figuras que portan bastones, Paracas"
+  },
+  {
+   "r": 19,
+   "g": 0,
+   "title": "¿Por qué un zorro lleva pintura de guerrero?",
+   "x": "Esta botella moche, fechada entre los años 500 y 800, tiene cabeza de zorro y un turbante. Una franja blanca baja por el hocico entre dos franjas rojas.",
+   "y": "El mismo diseño aparece en retratos de guerreros. El parecido permite comparar las convenciones del taller. Por sí solo no revela qué personaje o relato quiso evocar el ceramista.",
+   "cite": "The Metropolitan Museum of Art, s. f.-b",
+   "art": "Botella con cabeza de zorro, Moche"
   }
  ],
  "incas": [
@@ -12363,7 +12868,7 @@ const authors=[
 ['Carlos Contreras y Marcos Cueto','Una mirada de largo plazo','Congreso de la República del Perú','En la sexta edición de Historia del Perú contemporáneo, los autores estudian la formación republicana, la integración nacional y los desafíos de la modernización. Los cortes atraviesan varios gobiernos.','El comienzo de la integración nacional en 1899 coincide con el inicio del gobierno de López de Romaña. El corte de 1948 permite relacionar el Ochenio con las transformaciones urbanas posteriores.',[['Siglo XIX','Construcción republicana'],['1899–1948','Integración nacional'],['1948–2018','Modernización']],'au1']];
 const I=DATA.incas,study=DATA.research,eras=['Hurin Cusco','Hanan Cusco','Sucesión disputada','Expansión imperial','Guerra de sucesión','Conquista y alianzas','Vilcabamba'];
 const incaURL=r=>'incaico/gobernantes/'+slug(r[0]),evURL=i=>path(R[i-1])+'/h'+i,govURL=r=>'republica/'+slug(r.cat)+'/gobiernos/g'+r.id;
-function papers(k,i){return study.filter(a=>a[k]===i).map(r=>'<section class="paper"><small>Archivo · '+r.cite+'</small><h3>'+r.title+'</h3>'+ordered([r.x,r.y])+'</section>').join('')}
+function papers(k,i){return study.filter(a=>a[k]===i).map(r=>'<section class="paper"><small>Archivo · '+r.cite+'</small><h3>'+r.title+'</h3>'+(r.art?'<div class="pair"><section>'+ordered([r.x,r.y])+'</section>'+fig(r.art)+'</div>':ordered([r.x,r.y]))+'</section>').join('')}
 function incas(a){
 let at=Math.max(0,I.findIndex(x=>slug(x[0])===a)),r=I[at],[name,e,n,title,p,q,v,z,pic]=r;
 let source=e<3?'Samaniego Revatta, 2019, pp. 106–110; Universidad Nacional Federico Villarreal, s. f.; Museo Inka de la UNSAAC, s. f.':e===3?'Samaniego Revatta, 2019, pp. 109–112; Museo Inka de la UNSAAC, s. f.':e===4?'Samaniego Revatta, 2019, pp. 111–113, 151–160; Pontificia Universidad Católica del Perú, s. f.':e===5?'Universidad Nacional Federico Villarreal, s. f.; Samaniego Revatta, 2019, pp. 160–168':'Samaniego Revatta, 2019, pp. 165–170; Amado Gonzales, s. f.';
@@ -12371,16 +12876,99 @@ return '<small>Tahuantinsuyo · Gobernantes y sucesión</small><h1>Los incas y e
 function compare(a,b){
 let pair=[L[Number(a)-1]||L[48],L[Number(b)-1]||L[49]];
 let options=(r,j)=>'<label>Mandato '+(j+1)+'<select id="term'+j+'">'+L.map(x=>'<option value="'+x.id+'" '+(r.id===x.id?'selected':'')+'>'+x.name+' · '+x.dates+'</option>').join('')+'</select></label>';
-return '<small>República · Estudio comparado</small><h1>Comparar gobiernos</h1><div class="quick">'+goBtn('Índice de gobiernos','republica/gobiernos')+goBtn('Castilla y Echenique','republica/comparar/49/50')+goBtn('Los dos mandatos de Belaúnde','republica/comparar/113/116')+goBtn('Leguía y el Oncenio','republica/comparar/91/97')+'</div><div class="twins">'+pair.map(options).join('')+'</div><div class="twins">'+pair.map(r=>'<article><small>'+r.dates+'</small><h2>'+r.name+'</h2>'+fig(r.name)+facts([['Etapa',r.cat],[r.id>=130?'Fechas del mandato':'Registro del Congreso',r.register],['Decisiones',r.msg],['Hechos del mandato',r.more[0]],['Consecuencias',r.more[1]],[r.extra[0],ordered(r.extra.slice(1))]])+goBtn('Abrir ficha completa',govURL(r))+(r.id<127?citation('Biblioteca del Congreso de la República del Perú, s. f.-'+r.edition+'; Contreras & Cueto, 2018'):citeEvent(R[r.related.at(-1)-1]))+papers('g',r.id)+'</article>').join('')+'</div>'}
+return '<small>República · Estudio comparado</small><h1>Comparar gobiernos</h1><div class="quick">'+goBtn('Índice de gobiernos','republica/gobiernos')+goBtn('Castilla en 1845 y 1860','republica/comparar/49/57')+goBtn('Castilla y Echenique','republica/comparar/49/50')+goBtn('Los dos mandatos de Belaúnde','republica/comparar/113/116')+goBtn('Leguía y el Oncenio','republica/comparar/91/97')+'</div><div class="twins">'+pair.map(options).join('')+'</div><div class="twins">'+pair.map(r=>'<article><small>'+r.dates+'</small><h2>'+r.name+'</h2>'+fig(r.name)+facts([['Etapa',r.cat],[r.id>=130?'Fechas del mandato':'Registro del Congreso',r.register],['Decisiones',r.msg],['Hechos del mandato',r.more[0]],['Consecuencias',r.more[1]],[r.extra[0],ordered(r.extra.slice(1))]])+goBtn('Abrir ficha completa',govURL(r))+(r.id<127?citation('Biblioteca del Congreso de la República del Perú, s. f.-'+r.edition+'; Contreras & Cueto, 2018'):citeEvent(R[r.related.at(-1)-1]))+papers('g',r.id)+'</article>').join('')+'</div>'}
 const eventOrder=(x,y)=>(x.order??R.indexOf(x)+1)-(y.order??R.indexOf(y)+1);
 function pageGuide(a){
 let n=Math.max(1,Math.min(445,parseInt(a)||35)),items=R.filter(r=>{let [v,w]=r.p.split('-').map(Number);return n>=v&&n<=(w||v)}).sort(eventOrder);
 let [end,desc]=[[11,'Presentación, índice y línea de tiempo'],[34,'Método, fuentes e historiografía'],[109,'Poblamiento y sociedades preincaicas'],[142,'El Tahuantinsuyo'],[147,'América comparada'],[180,'Conquista y resistencia'],[237,'Virreinato y rebeliones'],[277,'Emancipación'],[355,'República'],[376,'Artículos de ciencias sociales'],[420,'Preguntas DECO y explicaciones'],[439,'Admisión y recomendaciones'],[445,'Bibliografía y cierre']].find(x=>n<=x[0]);
 return '<small>Samaniego Revatta · 2019</small><h1>Índice del libro</h1><p class="note">Ubica la página del archivo PDF que estás leyendo. Los intervalos indican las síntesis relacionadas. El número del escaneo puede diferir del impreso.</p><div class="jump">'+goBtn('Guía de capítulos','periodizacion/guia-del-libro')+goBtn('Referencias','referencias')+'</div><form id="lookup"><label>Página del PDF <input type="number" min="1" max="445" required value="'+n+'" id="leaf"></label><button>Buscar</button></form><h2>'+desc+'</h2><div class="quick">'+(n>1?goBtn('← Anterior','periodizacion/paginas/'+(n-1)):'')+'<b>'+n+' / 445</b>'+(n<445?goBtn('Siguiente →','periodizacion/paginas/'+(n+1)):'')+'</div>'+(items.length?items.map(r=>'<a class="toc" href="#'+evURL(R.indexOf(r)+1)+'"><small>PDF '+r.p+'</small><strong>'+r.title+'</strong><span>→</span></a>').join(''):'<p>Esta página se describe en la guía de capítulos y no tiene una ficha histórica propia.</p>')+(n<35?goBtn('Ver periodizaciones','periodizacion'):'')}
-function trail(){return '<section class="routes">'+[['20','Gobernantes incas','incaico/gobernantes'],['30','Culturas y sitios','culturas'],['134','Gobiernos republicanos','republica/gobiernos'],[String(B.length),'Acciones militares','batallas']].map(([v,n,p])=>'<a href="#'+p+'"><strong>'+v+'</strong><span>'+n+'</span><b>↗</b></a>').join('')+'</section>'}
+function trail(){return '<section class="routes">'+[['20','Gobernantes incas','incaico/gobernantes'],['30','Culturas y sitios','culturas'],[String(L.length),'Registros de gobierno','republica/gobiernos'],[String(B.length),'Acciones militares','batallas']].map(([v,n,p])=>'<a href="#'+p+'"><strong>'+v+'</strong><span>'+n+'</span><b>↗</b></a>').join('')+'</section>'}
 
-function intro(i){
-let top='<section class="heroLine"><div><small>Historia del Perú · Guía interactiva</small><h1>¿Cómo se divide la historia del Perú?</h1><p class="note">Compara las propuestas de los historiadores. Después explora los periodos, los gobiernos y los escenarios de cada conflicto.</p><div class="jump">'+goBtn('Comparar gobiernos','republica/comparar/49/50')+goBtn('Índice del libro','periodizacion/paginas/35')+'</div></div>'+R[38].visual.replace('loading="lazy"','fetchpriority="high"').replace("<figure>",'<figure class="leadImage">')+'</section>'+trail()+'<h2>Periodización según cada autor</h2><div class="flow">'+panels.map((n,j)=>button(n,i===j,'periodizacion/'+slug(n))).join('')+'</div>';
+const arrow='<svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h17m-7-7 7 7-7 7"/></svg>';
+const bookmark='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h14v18l-7-5-7 5z"/></svg>';
+function savedLabel(){if($('saved'))$('saved').innerHTML=bookmark+'Mis fichas'+(saved.length?' ('+saved.length+')':'')}
+const visualURL=k=>k.startsWith('<')?k.match(/src="([^"]+)"/)[1]:P[k][0];
+const credit=k=>fig(k).split('<figcaption>')[1].split('</figcaption>')[0];
+const eras6=[
+[7,'Perú preincaico','Hasta c. 1200','Caral, valle de Supe'],
+[39,'Perú incaico','c. 1200 – 1532','Machu Picchu, Cusco'],
+[73,'Conquista y Virreinato','1532 – 1824','San Francisco, Lima'],
+[88,'República','1821 – actualidad','La proclamación, de Juan Lepiani']];
+const covers=[1,0,2,3];
+function panorama(j){
+let [id,name,dates,caption]=eras6[covers[j]],k=R[id-1].visual,src=visualURL(k).replace('/960px-','/1280px-');
+return '<div class="coverpic c'+j+'"><img fetchpriority="high" src="'+src+'" alt="'+caption+'" data-backup="'+visualURL(k)+'"></div>'+
+'<div class="covercopy"><small><span></span> Guía interactiva</small><h1>Historia del Perú</h1><p>De los primeros pobladores a la actualidad, a través de los lugares, las personas y los hechos que marcaron cada época.</p><a class="start6" href="#cronologia">Explorar cronología '+arrow+'</a></div>'+
+'<div class="coverctrl"><a href="#'+evURL(id)+'"><svg width="17" height="19" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="2.7"/></svg>'+caption+'</a><button aria-label="Imagen anterior" data-cover="'+((j+3)%4)+'">'+arrow+'</button><button aria-label="Imagen siguiente" data-cover="'+((j+1)%4)+'">'+arrow+'</button></div>'
+}
+function home6(){
+return '<section id="panorama" aria-label="Lugares y escenas históricas">'+panorama(0)+'</section>'+
+'<section class="era6"><div class="line6"><h2>Explora por época</h2><a href="#periodizacion/comparar-etapas">¿Cómo se divide la historia? '+arrow+'</a></div><div class="epochs">'+eras6.map(([n,name,dates],i)=>{
+let k=R[[6,42,62,87][i]].visual;
+return '<a href="#'+slugs[i+1]+'"><div class="crop"><img src="'+visualURL(k)+'" alt=""></div><div><small>'+dates+'</small><strong>'+name+'</strong>'+arrow+'</div></a>'}).join('')+'</div></section>'+trail()
+}
+function top6(i,home){
+return (home?home6():'')+'<section class="period6">'+(home?'<h2>¿Cómo se divide la historia del Perú?</h2>':'<small>Periodización</small><h1>¿Cómo se divide la historia del Perú?</h1>')+
+'<p class="note">La independencia se proclamó en 1821, el Congreso se instaló en 1822 y la batalla de Ayacucho se libró en 1824. ¿Cuál de esas fechas marca el inicio de la República? Compara los criterios de cada autor.</p><div class="authors6">'+panels.map((n,j)=>button(n,i===j,'periodizacion/'+slug(n))).join('')+'</div></section>'
+}
+function coverCredits(){return '<div class="credits6"><small>Imágenes de portada · Encuadres adaptados</small><ul>'+[39,7,73,88,43,63].map(n=>'<li>'+credit(R[n-1].visual)+'</li>').join('')+'</ul></div>'}
+function lens(){
+let v=$('viewer');if(!v||!v.showModal)return;
+const close=()=>v.close();
+v.onclick=e=>{if(e.target===v)close();else if(e.target.tagName==='IMG')$('zoomPhoto').click()};$('hidePhoto').onclick=close;
+$('zoomPhoto').onclick=()=>{let on=$('photoStage').classList.toggle('enlarge');$('zoomPhoto').textContent=on?'Ajustar':'Ampliar'};
+v.onclose=()=>{$('photoStage').innerHTML='';$('photoStage').classList.remove('enlarge');$('zoomPhoto').textContent='Ampliar'};
+document.addEventListener('click',e=>{
+const b=e.target.closest('[data-cover]');
+if(b){let prev=b.getAttribute('aria-label');$('panorama').innerHTML=panorama(+b.dataset.cover);$('panorama').querySelector('[aria-label="'+prev+'"]').focus({preventScroll:true});return}
+const a=e.target.closest('figure > a');if(!a||e.metaKey||e.ctrlKey||e.shiftKey)return;
+const im=a.querySelector('img');if(!im||im.hidden)return;
+e.preventDefault();let full=new Image();full.alt=im.alt;full.src=im.currentSrc||im.src;$('photoStage').replaceChildren(full);$('photoCaption').innerHTML=a.parentNode.querySelector('figcaption')?.innerHTML||esc(im.alt);v.showModal();$('hidePhoto').focus();
+})
+}
+document.addEventListener('error',e=>{let el=e.target;if(el.tagName==='IMG'&&el.dataset?.backup){const src=el.dataset.backup;delete el.dataset.backup;el.src=src}},true)
+lens();
+const orderedHistory=()=>R.slice().sort(eventOrder);
+function date6(r){return r.d.includes('pieza ilustrada')?'Pieza ilustrada · '+r.d.split(' · ')[0]:r.d}
+function momentRows(t,word){
+let terms=norm(word).trim().split(/\s+/);
+let rows=orderedHistory().filter(r=>(!t||t===r.tab)&&terms.every(w=>norm([r.d,r.title,r.g,r.h,r.b,r.c,r.f,r.n].join(' ')).includes(w)));
+return '<div class="total6" role="status">'+rows.length+(rows.length===1?' ficha':' fichas')+'</div>'+(rows.length?unique(rows.map(r=>r.tab)).map(tab=>'<section class="epochRows"><h2>'+tabs[tab]+'</h2><ul>'+rows.filter(r=>r.tab===tab).map(r=>'<li><a href="#'+evURL(R.indexOf(r)+1)+'"><span>'+date6(r)+'</span><div><b>'+r.title+'</b><em>'+r.g+'</em></div>'+arrow+'</a></li>').join('')+'</ul></section>').join(''):'<p>Prueba con otro término o elige todas las épocas.</p>')
+}
+function moments(a,b){
+let t=Math.max(0,slugs.indexOf(a));if(t>4)t=0;
+let word='';try{word=decodeURIComponent(b||'')}catch{}
+return '<small>De los primeros pobladores a la actualidad</small><h1>Cronología del Perú</h1><p class="note">Elige una época o busca un tema. Los hechos se agrupan por periodo. Las fechas de hallazgos y objetos se indican por separado.</p><div class="filters6"><label>Época<select id="age6">'+['Todas las épocas',...tabs.slice(1,5)].map((s,j)=>'<option value="'+j+'" '+(t===j?'selected':'')+'>'+s+'</option>').join('')+'</select></label><label>Filtrar fichas<input id="word6" type="search" autocomplete="off" value="'+esc(word)+'" placeholder="Por ejemplo, guano o educación"></label></div><div id="results6">'+momentRows(t,word)+'</div>'
+}
+function connect6(){
+if($('age6')){
+const filter=()=>{let t=+$('age6').value,w=$('word6').value;$('results6').innerHTML=momentRows(t,w);history.replaceState(null,'','#cronologia/'+(t?slugs[t]:'todas')+'/'+encodeURIComponent(w))};
+$('age6').onchange=filter;$('word6').oninput=filter}
+if($('cultureA')){let change=()=>go('culturas/comparar/'+$('cultureA').value+'/'+$('cultureB').value);$('cultureA').onchange=change;$('cultureB').onchange=change}
+if($('findGov'))$('findGov').oninput=()=>{let value=norm($('findGov').value).trim(),named=L.filter(r=>norm(r.name).includes(value)),set=named.length?named:L.filter(r=>norm(r.name+' '+r.dates+' '+r.cat+' '+r.msg).includes(value));$('govIndex').innerHTML=presidents6(set)};
+}
+function presidents6(pp){return (pp.some(x=>x.id===49)?'<p class="note">Los encargos temporales y los retornos al poder tienen su propia ficha. Por eso un presidente puede tener varias entradas durante un mismo mandato.</p>':'')+'<p role="status" class="total6">'+pp.length+(pp.length===1?' registro de gobierno':' registros de gobierno')+'</p>'+unique(pp.map(x=>x.cat)).map(n=>'<h3 class="block">'+n+'</h3>'+shortIndex(pp.filter(r=>r.cat===n))).join('')}
+function oneMoment(r){
+let seq=orderedHistory(),i=seq.indexOf(r),j=R.indexOf(r)+1;
+let link=(x,side)=>x?'<a href="#'+evURL(R.indexOf(x)+1)+'"><small>'+side+'</small>'+x.title+'</a>':'<span></span>';
+return '<div class="single6"><div class="crumbs"><a href="#cronologia/'+slugs[r.tab]+'">Cronología</a> / <a href="#'+slugs[r.tab]+'/'+slug(r.g)+'">'+r.g+'</a> / <a href="#'+path(r)+'">'+r.h+'</a></div>'+entry(r).replace('<h3>','<h1>').replace('</h3>','</h1>')+'<div class="neighbors">'+link(seq[i-1],'← Anterior')+link(seq[i+1],'Siguiente →')+'</div></div>'
+}
+const cultureKey=(i)=>C[i][1]==='Huancas'?'Huancas':R[+C[i][0]-1].visual;
+function matchCultures(first,second){
+const index=(s,fallback)=>{let k=C.findIndex(r=>slug(r[1])===s);return k<0?fallback:k};
+const l=index(first,11),r=index(second,19);
+const pair=[l,r];
+const values=(i)=>{let [n,name,place,theme,detail,lesson]=C[i],e=R[n-1];return [date6(e),place,theme,DATA.objects[i][0],lesson]};
+const pick=pair.map((i,j)=>'<label><small>Cultura '+(j?'B':'A')+'</small><select id="culture'+(j?'B':'A')+'">'+C.map((c,k)=>'<option value="'+slug(c[1])+'" '+(i===k?'selected':'')+'>'+c[1]+'</option>').join('')+'</select></label>').join('');
+const row=(n,v)=>'<tr><th scope="row">'+n+'</th>'+pair.map(i=>'<td>'+v(i)+'</td>').join('')+'</tr>';
+return '<small>Atlas cultural</small><h1>Comparar culturas y sitios</h1><div class="quick">'+goBtn('Moche y Chimú','culturas/comparar/moche/chimu')+goBtn('Wari y Tiahuanaco','culturas/comparar/wari/tiahuanaco')+goBtn('Paracas y Nasca','culturas/comparar/paracas/nasca')+'</div><div class="pairChoices">'+pick+'</div>'+(l===r?'<p role="status">Has elegido la misma cultura. Cambia una de las dos para comparar.</p>':'')+
+'<table class="matrix"><thead><tr><th scope="col">Aspecto</th>'+pair.map(i=>'<th scope="col">'+C[i][1]+'</th>').join('')+'</tr></thead><tbody>'+row('Imagen',i=>fig(cultureKey(i)))+['Referencia temporal','Ubicación','Rasgos','Evidencia','Interpretación'].map((n,j)=>row(n,i=>values(i)[j])).join('')+row('Lecturas',i=>refer('culturas/'+slug(C[i][1]),'Ficha de '+C[i][1]+' →')+citeEvent(R[C[i][0]-1]))+'</tbody></table>'
+}
+function moreCulture(i){
+const c=C[i],pair=[3,0,3,4,3,6,5,11,16,10,11,19,11,17,11,14,17,16,19,11,21,20,19,16,25,24,27,26,27,17][i],p=C[pair];
+return '<a class="compare6" href="#culturas/comparar/'+slug(c[1])+'/'+slug(p[1])+'">Comparar con '+p[1]+' '+arrow+'</a>'
+}
+function intro(i,home){let top=top6(i,home);
 if(i===7)return top+'<h2>Cómo se construye una interpretación</h2>'+[['Guamán Poma de Ayala','Felipe Guamán Poma de Ayala','Su crónica combina dibujos y textos dirigidos al rey. Al contrastar su escena de la muerte de Atahualpa con testimonios de época se distinguen representación y acontecimiento.'],['Inca Garcilaso de la Vega','Inca Garcilaso de la Vega','Los Comentarios reales, publicados en 1609 en su primera parte, combinan memoria familiar, tradición oral y lectura de cronistas españoles.'],['María Rostworowski','María Rostworowski','La etnohistoria cruza visitas, documentos judiciales y crónicas para estudiar autoridades andinas y relaciones económicas. Un litigio por tierras puede revelar cómo se organizaba una comunidad.'],['Jorge Basadre','Jorge Basadre','La historia republicana exige comparar constituciones, prensa, memorias y estadísticas. Una ley indica qué se dispuso. Para saber qué cambió, también hacen falta testimonios sobre su aplicación.']].map(([t,k,p])=>'<article class="scene"><h3>'+t+'</h3><div class="pair">'+ordered(splitText(p))+fig(k)+'</div></article>').join('')+'<aside>Fuentes escritas, orales, materiales y audiovisuales aportan indicios distintos. Arqueología, paleografía, cronología, toponimia y otras disciplinas ayudan a fecharlos, ubicarlos e interpretarlos. Samaniego Revatta (2019), sección de fuentes e historiografía.</aside>'
 if(i===8)return top+goBtn('Buscar por página del PDF','periodizacion/paginas/35')+'<h2>Qué contiene el escaneo</h2><p>Frank Jimmy Samaniego Revatta, <em>La historia del Perú. Compendio</em>, tercera edición, 2019. Las citas indican las páginas impresas. La indicación PDF corresponde a la posición en el escaneo. Una ficha puede sintetizar varias páginas.</p>'+[['1–11','Portada, presentación, índice y línea de tiempo. Se repiten las páginas impresas 3 y 4.'],['12–34','Capítulo 1. Método, fuentes, periodización e historiografía. Se repiten las páginas impresas 11 y 12.'],['35–109','Capítulos 2 a 6. Poblamiento, Arcaico, Formativo y culturas regionales.'],['110–142','Capítulo 7. Tahuantinsuyo y vida cotidiana.'],['143–147','Capítulo 8. América comparada. Falta la página impresa 138. Mayapán se complementa con el INAH.'],['148–180','Capítulos 9 a 11. Conquista, resistencia y guerras civiles.'],['181–237','Capítulos 12 a 14. Virreinato, reformas y rebeliones.'],['238–277','Capítulo 15. Independencia y proyectos políticos.'],['278–355','Capítulo 16. República hasta abril de 2019.'],['356–376','Artículos de ciencias sociales sobre cultura, religión, desigualdad y educación.'],['377–420','Preguntas DECO y explicaciones. Material de práctica, agrupado aparte del relato cronológico.'],['421–439','Preguntas de admisión, claves y recomendaciones de estudio.'],['440–445','Bibliografía, colofón y contraportada.']].map(([n,d])=>'<p><b>PDF '+n+'</b> · '+d+'</p>').join('')+'<aside>La cronología sintetiza los temas históricos. No reproduce los artículos ni el banco de preguntas. Las fichas posteriores al libro llevan fuentes propias. Las imágenes son ilustrativas y pueden ser retratos posteriores, mapas actuales o recreaciones.</aside>'
 let [name,title,pic,desc,detail,parts,source]=authors[i];return top+'<div class="overview"><section><small>'+name+'</small><h2>'+title+'</h2>'+ordered([desc,detail].flatMap(splitText))+'<div class="refs">'+(i<5?'Samaniego Revatta, 2019, páginas impresas '+(i<3?'21 (PDF 26)':'52–53 (PDF 57–58)'):'Selección de etapas')+(i===5?' (Basadre, 1983)':i===6?' (Contreras & Cueto, 2018)':'')+'</div></section>'+fig(pic)+'</div>'+seg(parts)+'<p class="note">Esquema de lectura. Los bloques indican el orden de las etapas y no representan su duración proporcional.</p><h2>Una fecha, distintas lecturas</h2><div class="periods">'+[['1532','La captura de Atahualpa','En la división tradicional abre la conquista. Para Silva Santisteban comienza la etapa colonial y para Macera empieza el periodo de dependencia.'],['1821','La proclamación','Marca el paso a la República en el esquema tradicional. Basadre toma la instalación del Congreso en 1822 como punto de partida de su historia republicana.'],['1895 o 1899','El segundo civilismo','La caída de Cáceres permite iniciar el periodo en 1895. Samaniego separa el mandato de Piérola e inicia la República Aristocrática en 1899.']].map(([a,b,c])=>'<section><small>'+a+'</small><h3>'+b+'</h3><p>'+c+'</p></section>').join('')+'</div><div class="refs">'+citation('Contreras et al., 2010, p. 372; Contreras & Cueto, 2018')+'</div>'}
@@ -12400,18 +12988,18 @@ const all=unique(R.flatMap(r=>r.refs.map(z=>z[1]))).filter(u=>!H.some(h=>h[3]===
 return '<small>Biblioteca de consulta</small><h1>Referencias bibliográficas</h1><p class="note">Las citas del texto siguen el sistema autor–año. Las páginas corresponden a la numeración impresa de Samaniego. «s. f.» indica una referencia sin fecha confirmada. Las fotografías y los mapas tienen créditos independientes.</p>'+switcher([
 ['Libros y documentos ('+rs.length+')','<div class="biblio">'+rs.map(([author,date,title,url])=>'<p>'+esc(author)+(author.endsWith('.')?'':'.')+' ('+date+'). <em>'+esc(title)+'</em> '+(url?links([['Consultar',url]]):'Edición impresa.')+'</p>').join('')+'</div>'],
 ['Documentos de gobierno ('+docs.length+')','<p class="note">Selección de la Biblioteca del Congreso. Una ley, su publicación y el inicio efectivo del mandato pueden tener fechas diferentes.</p>'+docs.map(x=>'<div class="docrow"><section><small>'+x.dates+'</small><h3>'+x.name+'</h3>'+links([x.doc])+'</section>'+goBtn('Ver mandato',govURL(x))+'</div>').join('')],['Archivo comentado ('+study.length+')',study.map(x=>'<a class="toc" href="#'+evURL(x.r)+'"><small>'+R[x.r-1].d+'</small><strong>'+x.title+'</strong><span>→</span></a>').join('')],['Lecturas complementarias','<p>Catálogos, documentos y estudios relacionados con los temas de cada capítulo.</p>'+ordered(all.map(u=>{const r=R.find(x=>x.refs.some(z=>z[1]===u));return links([[r.title+' · '+u.split('/')[2],u]])}))+links([['Catálogo de recursos del proyecto',base]])],
-['Créditos visuales','<p>Las imágenes de personajes y escenas pueden ser representaciones posteriores. Los mapas modernos sirven para localizar los hechos. Los enlaces permiten consultar los datos originales y las condiciones de cada archivo.</p>'+links([['Imágenes de la primera selección',base+'/CREDITOS.md']])+ordered(Object.keys(P).sort((a,b)=>a.localeCompare(b,'es')).map(k=>{let [u,l,a,c,b]=P[k];return links([[k,l]])+' · '+esc(a||'Wikimedia Commons')+' · '+(b?links([[c,b]]):esc(c))}))]],a==='documentos'?1:a==='archivo'?2:0)}
+['Créditos visuales',coverCredits()+'<p>Las imágenes de personajes y escenas pueden ser representaciones posteriores. Los mapas modernos sirven para localizar los hechos. Los enlaces permiten consultar los datos originales y las condiciones de cada archivo.</p>'+links([['Imágenes de la primera selección',base+'/CREDITOS.md']])+ordered(Object.keys(P).sort((a,b)=>a.localeCompare(b,'es')).map(k=>{let [u,l,a,c,b]=P[k];return links([[k,l]])+' · '+esc(a||'Wikimedia Commons')+' · '+(b?links([[c,b]]):esc(c))}))]],a==='documentos'?1:a==='archivo'?2:0)}
 const splitText=t=>t.split(/(?<!\b[A-ZÁÉÍÓÚ]\.)(?<=\.) (?=[A-ZÁÉÍÓÚ¿])/u).map(q=>q.trim()).filter(Boolean);
 const reading=(label,t)=>'<li><b>'+label+'.</b> '+t+'</li>';
 const refer=(route,title)=>'<a href="#'+route+'">'+title+'</a>';
 const listNav=(a,n='En esta sección')=>a.length?'<div class="topiclist"><small>'+n+'</small>'+ordered(a.map(([path,title])=>refer(path,title)))+'</div>':'';
 function entry(r){
 const id=R.indexOf(r)+1;
-return '<article class="reading" id="h'+id+'"><small>'+r.d+'</small><h3>'+r.title+'</h3><div class="pair"><section><ul class="bullets">'+[r.b,r.c].flatMap(splitText).map(v=>'<li>'+v+'</li>').join('')+reading('Dato clave',r.f)+reading('En detalle',r.n)+'</ul>'+citeEvent(r)+'</section>'+fig(r.visual)+'</div>'+papers('r',id)+(id===106?anarchy():'')+rulers(id)+extraLinks(id)+'<div class="endline">'+refer(evURL(id),'Enlace al hito')+saveBtn('h'+id)+'</div></article>'}
+return '<article class="reading" id="h'+id+'"><small>'+date6(r)+'</small><h3>'+r.title+'</h3><div class="pair"><section><ul class="bullets">'+[r.b,r.c].flatMap(splitText).map(v=>'<li>'+v+'</li>').join('')+reading('Dato clave',r.f)+reading('En detalle',r.n)+'</ul>'+citeEvent(r)+'</section>'+fig(r.visual)+'</div>'+papers('r',id)+(id===106?anarchy():'')+rulers(id)+extraLinks(id)+'<div class="endline">'+refer(evURL(id),'Enlace al hito')+saveBtn('h'+id)+'</div></article>'}
 function gov(r){return '<article class="reading gov" id="g'+r.id+'"><small>'+r.dates+'</small><h3>'+r.name+'</h3>'+mandate(r)+'<div class="endline">'+refer(govURL(r),'Enlace al mandato')+refer('republica/comparar/'+r.id+'/'+(L.find(x=>x.name===r.name&&x!==r)||L[r.id]||L[r.id-2]).id,'Comparar gobiernos')+saveBtn('g'+r.id)+'</div></article>'}
 function govSource(r){let i=r.id,yy=R[r.related.at(-1)-1],a=['Biblioteca del Congreso de la República del Perú, s. f.-'+r.edition,'Contreras & Cueto, 2018'];
 if(i>=127)return citeEvent(yy);
-for(let [lo,hi,n] of [[4,4,'Ministerio de Defensa del Perú, 2023'],[79,79,'Biblioteca Nacional del Perú, s. f., p. 22'],[3,5,'Archivo General del Congreso de la República, s. f.'],[19,25,'Congreso General Constituyente, 1828, art. 83'],[32,32,'Biblioteca del Congreso de la República del Perú, s. f.-a, decreto del 10 de octubre de 1835'],[34,35,'Asamblea de Huaura, 1836'],[36,49,'Congreso General del Perú, 1839'],[52,55,'Convención Nacional del Perú, 1856'],[74,80,'Museo del Congreso, s. f.-a'],[81,81,'Salinas, 2011, p. 385'],[82,86,'Museo del Congreso, s. f.-b'],[104,104,'Congreso Constituyente, 1936'],[116,116,'CVR, 2003'],[117,117,'Banco Central de Reserva del Perú, s. f.']])if(i>=lo&&i<=hi)a.push(n);
+for(let [lo,hi,n] of [[4,4,'Ministerio de Defensa del Perú, 2023'],[79,79,'Biblioteca Nacional del Perú, s. f., p. 22'],[3,5,'Archivo General del Congreso de la República, s. f.-a'],[19,25,'Congreso General Constituyente, 1828, art. 83'],[32,32,'Biblioteca del Congreso de la República del Perú, s. f.-a, decreto del 10 de octubre de 1835'],[34,35,'Asamblea de Huaura, 1836'],[36,49,'Congreso General del Perú, 1839'],[52,55,'Convención Nacional del Perú, 1856'],[74,80,'Museo del Congreso, s. f.-a'],[81,81,'Salinas, 2011, p. 385'],[82,86,'Museo del Congreso, s. f.-b'],[104,104,'Congreso Constituyente, 1936'],[116,116,'CVR, 2003'],[117,117,'Banco Central de Reserva del Perú, s. f.']])if(i>=lo&&i<=hi)a.push(n);
 return citation(a.join('; '))}
 function mandate(r){
 let i=r.id,other=L.filter(x=>x.name===r.name&&x!==r);
@@ -12430,7 +13018,7 @@ let i=Math.max(0,C.findIndex(x=>slug(x[1])===a));
 return '<small>Atlas cultural · '+C.length+' fichas</small><h1>Culturas y sitios arqueológicos</h1><div class="layout"><div class="left"><small>Culturas y sitios</small>'+C.map((x,j)=>button(x[1],i===j,'culturas/'+slug(x[1]))).join('')+'</div><section class="panel"><label class="mobile">Elige una cultura<select id="choose">'+C.map((x,j)=>'<option value="culturas/'+slug(x[1])+'" '+(i===j?'selected':'')+'>'+x[1]+'</option>').join('')+'</select></label>'+culture(i)+'<div class="bar">'+(i?refer('culturas/'+slug(C[i-1][1]),'← '+C[i-1][1]):'')+(i<C.length-1?refer('culturas/'+slug(C[i+1][1]),C[i+1][1]+' →'):'')+'</div></section></div>'}
 function culture(i){
 let [n,name,place,theme,detail,lesson]=C[i],r=R[n-1],hua=name==='Huancas',obj=DATA.objects[i];
-return '<small>'+r.d+'</small><h2>'+name+'</h2><div class="pair"><section><ul class="bullets">'+reading('Ubicación',place)+reading('Rasgos principales',theme)+'</ul><h4>Economía y sociedad</h4>'+ordered(hua?['Las comunidades del Mantaro se organizaron antes de la expansión inca.',...splitText(detail)]:[r.b,r.c,...splitText(detail)])+'</section>'+fig(hua?'Huancas':r.visual)+'</div><div class="context"><h3>'+obj[0]+'</h3>'+ordered(obj.slice(1))+'</div><h4>Claves para interpretar la evidencia</h4>'+ordered([lesson,hua?'El escudo representa alianzas y privilegios del periodo colonial. Es posterior a la época preincaica.':r.n,hua?'Los chancas de Andahuaylas y los huancas del Mantaro fueron sociedades diferentes.':r.f])+citeEvent(r)+papers('r',+n)+listNav([[evURL(+n),'Ver en la cronología'],...(name==='Incas'?[['incaico/gobernantes','Gobernantes incas']]:[])],'Seguir leyendo')}
+return '<small>'+date6(r)+'</small><h2>'+name+'</h2>'+moreCulture(i)+'<div class="pair"><section><ul class="bullets">'+reading('Ubicación',place)+reading('Rasgos principales',theme)+'</ul><h4>Economía y sociedad</h4>'+ordered(hua?['Las comunidades del Mantaro se organizaron antes de la expansión inca.',...splitText(detail)]:[r.b,r.c,...splitText(detail)])+'</section>'+fig(hua?'Huancas':r.visual)+'</div><div class="context"><h3>'+obj[0]+'</h3>'+ordered(obj.slice(1))+'</div><h4>Claves para interpretar la evidencia</h4>'+ordered([lesson,hua?'El escudo representa alianzas y privilegios del periodo colonial. Es posterior a la época preincaica.':r.n,hua?'Los chancas de Andahuaylas y los huancas del Mantaro fueron sociedades diferentes.':r.f])+citeEvent(r)+papers('r',+n)+([19,21,26].includes(+n)?'<section class="cultureDetail">'+entry(R[({19:174,21:175,26:176})[+n]-1])+'</section>':'')+listNav([[evURL(+n),'Ver en la cronología'],...(name==='Incas'?[['incaico/gobernantes','Gobernantes incas']]:[])],'Seguir leyendo')}
 function periodIndex(t,g,topics,topic,main,all,isGov,pp){
 let nav=[];
 if(t===4&&!all&&pp.length)nav.push(isGov?[main,'Hitos de este periodo']:[main+'/gobiernos','Gobiernos del periodo ('+pp.length+')']);
@@ -12449,7 +13037,7 @@ function cast(){return '<section class="deep"><small>Expediente · Primer gobier
 let saved=[];try{saved=JSON.parse(localStorage.getItem('peru-mis-fichas-v1')||'[]');if(!Array.isArray(saved))saved=[]}catch{}
 function saveBtn(k){return '<button class="save" data-pin="'+k+'" aria-pressed="'+saved.includes(k)+'">'+(saved.includes(k)?'★ Guardado':'☆ Guardar')+'</button>'}
 function savedView(){return '<h1>Mis fichas</h1><p class="note">Guarda hitos, gobernantes incas, mandatos y batallas con la estrella. Esta colección pertenece a este navegador.</p>'+(saved.length?saved.map(k=>{const n=Number(k.slice(1));if(k[0]==='i'&&I[n])return '<div class="pageLine">'+goBtn(I[n][0],incaURL(I[n]))+saveBtn(k)+'</div>';if(k[0]==='b'&&B[n])return '<div class="pageLine">'+goBtn(B[n].title+' · '+B[n].date,'batallas/'+slug(B[n].group)+'/'+slug(B[n].title))+saveBtn(k)+'</div>';return k[0]==='g'&&L[n-1]?gov(L[n-1]):k[0]==='h'&&R[n-1]?entry(R[n-1]):''}).join(''):'<div class="bookBox">Todavía no hay fichas guardadas. Abre una ficha y pulsa ☆ Guardar para volver aquí cuando quieras.</div>')}
-document.addEventListener('click',e=>{let b=e.target.closest('[data-pin]');if(!b)return;let k=b.dataset.pin;saved=saved.includes(k)?saved.filter(x=>x!==k):[...saved,k];try{localStorage.setItem('peru-mis-fichas-v1',JSON.stringify(saved))}catch{$('notice').textContent='Solo se guardará durante esta sesión.'}if(location.hash==='#guardadas'){render();return}b.outerHTML=saveBtn(k);$('saved').textContent='★ Mis fichas ('+saved.length+')'})
+document.addEventListener('click',e=>{let b=e.target.closest('[data-pin]');if(!b)return;let k=b.dataset.pin;saved=saved.includes(k)?saved.filter(x=>x!==k):[...saved,k];try{localStorage.setItem('peru-mis-fichas-v1',JSON.stringify(saved))}catch{$('notice').textContent='Solo se guardará durante esta sesión.'}if(location.hash==='#guardadas'){render();return}b.outerHTML=saveBtn(k);savedLabel()})
 function findMore(has){let arr=[...I.flatMap(x=>has(x.join(' '))?[goBtn(x[0]+' · Incas',incaURL(x))]:[]),...timeline.flatMap(r=>has([r.title,r.group,r.place,r.leaders,r.date,r.why,r.how,r.after,r.terrain].join(' '))?[goBtn(r.title+' · '+r.place,'batallas/'+slug(r.group)+'/'+slug(r.title))]:[]),...C.flatMap((r,i)=>has(r.slice(1).concat(DATA.objects[i]).join(' '))?[goBtn(r[1]+' · Cultura','culturas/'+slug(r[1]))]:[]),...authors.flatMap((r,i)=>has(r[0])?[goBtn(r[0],'periodizacion/'+slug(panels[i]))]:[])];return arr.length?'<h3>Accesos directos</h3><div class="quick">'+arr.join('')+'</div>':''}
 let atlasMap=null,play=null;
 function clearAtlas(){clearInterval(play);play=null;if(atlasMap){atlasMap.remove();atlasMap=null}}
@@ -12495,8 +13083,8 @@ show(ix,false);if(window.L?.map)attach();else{let script=document.createElement(
 }
 document.addEventListener('click',e=>{let b=e.target.closest('[data-switch]');if(!b)return;let p=b.closest('.switcher');p.querySelectorAll(':scope > .flow > button').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));p.querySelectorAll(':scope > .pane').forEach((x,i)=>x.hidden=i!==Number(b.dataset.switch))})
 function extraLinks(i){
-let c=C.filter(x=>+x[0]===i), ids=({58:[0],59:[1],60:[2],61:[3],78:[4],84:[5],91:[6,7,8],94:[9],95:[10],99:[11],102:[12,13],104:[14],105:[15],106:[16],112:[17,18,19],115:[20],116:[21,22,23,41,42,43,44,24],117:[25,26,27,28],118:[45,46,29,30],119:[31],120:[47,48,32,33],121:[34,35,36,37,38,39,40]})[i]||[];
-return listNav([...I.filter(x=>x[2]===i).map(x=>[incaURL(x),x[0]]),...c.map(x=>['culturas/'+slug(x[1]),'Cultura · '+x[1]]),...ids.map(j=>['batallas/'+slug(B[j].group)+'/'+slug(B[j].title),'Mapa · '+B[j].title]),...(i===108?[[govURL(L[48]),'Castilla · Primer gobierno']]:[])],'Para profundizar')}
+let c=C.filter(x=>+x[0]===i), ids=({58:[0],59:[1],60:[2],61:[3],78:[4],84:[5],91:[6,7,8],94:[9],95:[10],99:[11],102:[12,13],104:[14],105:[15],106:[16],178:[49],179:[50],112:[17,18,19],115:[20],116:[21,22,23,41,42,43,44,24],117:[25,26,27,28],118:[45,46,29,30],119:[31],120:[47,48,32,33],121:[34,35,36,37,38,39,40]})[i]||[];
+return listNav([...I.filter(x=>x[2]===i).map(x=>[incaURL(x),x[0]]),...c.map(x=>['culturas/'+slug(x[1]),'Cultura · '+x[1]]),...ids.map(j=>['batallas/'+slug(B[j].group)+'/'+slug(B[j].title),'Mapa · '+B[j].title]),...([108,109,110,177,178,179,180].includes(i)?[['republica/comparar/49/57','Castilla en 1845 y 1860 · Comparar mandatos']]:[])],'Para profundizar')}
 const base='https://github.com/amadorjara-alt/Historia-del-Per-/tree/main/fuentes';
 const group=t=>unique(R.filter(r=>r.tab===t).map(r=>r.g)),path=r=>slugs[r.tab]+'/'+slug(r.g)+'/'+slug(r.h);
 
@@ -12505,17 +13093,17 @@ function rulers(i){let rr=L.filter(r=>r.related.includes(i));if(!rr.length)retur
 
 let notes=['','Las fechas arqueológicas son aproximadas. Algunas sociedades coexistieron. La sección final compara otras regiones de América.','La tradición oral, las crónicas y la arqueología permiten contrastar versiones del pasado inca.','La conquista antecede a la creación del virreinato en 1542. La resistencia, las guerras civiles y la emancipación se superponen con otras etapas.','Gobiernos, conflictos y cambios sociales desde la independencia.'];
 const tools=(count)=>'<div class="bar"><span class="badge">'+count+'</span></div>';
-function shortIndex(a){return '<ul class="govlist">'+a.map(r=>'<li><a href="#'+govURL(r)+'"><span>'+r.dates+'</span>'+r.name+'</a><p>'+r.msg+'</p></li>').join('')+'</ul>'}
+function shortIndex(a){return '<ul class="govlist">'+a.map(r=>'<li><a href="#'+govURL(r)+'"><img src="'+visualURL(r.name)+'" loading="lazy" alt="" onerror="this.hidden=true"><span>'+r.dates+'</span>'+r.name+'</a><p>'+r.msg+'</p></li>').join('')+'</ul>'}
 function selectedList(pp,all,id){
 let chosen=pp.find(r=>'g'+r.id===id);
 if(chosen){let j=chosen.id;return gov(chosen)+'<div class="bar">'+(L[j-2]?refer(govURL(L[j-2]),'← '+L[j-2].name):'')+(L[j]?refer(govURL(L[j]),L[j].name+' →'):'')+'</div>'}
 if(!all)return pp.map(gov).join('');
-return unique(pp.map(x=>x.cat)).map(n=>'<h3 class="block">'+n+'</h3>'+shortIndex(pp.filter(r=>r.cat===n))).join('')}
-function render(){clearAtlas();if($('saved'))$('saved').textContent='★ Mis fichas ('+saved.length+')';
+return '<label class="find6">Buscar en los gobiernos<input id="findGov" type="search" placeholder="Nombre, fecha, periodo u obra"></label><div id="govIndex">'+presidents6(pp)+'</div>'}
+function render(){clearAtlas();savedLabel();
 let [s,a,b,id]=location.hash.slice(1).split('/'),t=Math.max(0,slugs.indexOf(s)),q=norm($('q').value.trim()),out='',groups=group(t),g=groups.find(x=>slug(x)===a)||groups[0],main=slugs[t]+'/'+slug(g||''),all=t===4&&a==='gobiernos',isGov=t===4&&(all||b==='gobiernos');
-$('tabs').innerHTML=tabs.map((n,i)=>button(n,i===t&&!q,slugs[i])).join('');
+$('tabs').innerHTML=tabs.map((n,i)=>button(n,i===t&&!q&&s!=='cronologia'&&s!=='guardadas',i===0?'periodizacion/comparar-etapas':slugs[i])).join('');
 if(q){let has=v=>norm(v).includes(q),rr=R.filter(r=>has([r.d,r.title,r.b,r.c,study.filter(x=>x.r===R.indexOf(r)+1).map(x=>[x.title,x.x,x.y].join(' ')).join(' '),r.n,r.f,r.g,r.h,r.title.includes('anarquía')?DATA.anarchy.flat().join(' '):''].join(' '))),ll=L.filter(r=>has([r.name,r.dates,r.msg,r.cat,study.filter(x=>x.g===r.id).map(x=>[x.title,x.x,x.y].join(' ')).join(' '),...r.more,...r.extra,r.register,r.doc?.[0],r.id===49?DATA.castilla.flat().join(" "):""].join(' ')));out='<h2>Resultados de búsqueda</h2>'+findMore(has)+tools(rr.length+' hitos · '+ll.length+' mandatos')+(ll.length?'<h3>Gobiernos</h3>'+(ll.length>5?shortIndex(ll):ll.map(x=>gov(x)).join('')):'')+(rr.length?'<h3 class="block">Hitos y apuntes</h3>'+rr.sort(eventOrder).map(x=>entry(x)).join(''):'')+(!rr.length&&!ll.length&&!findMore(has)?'<p class="empty">Prueba otro nombre, fecha o tema.</p>':'')}
-else if(s==='guardadas')out=savedView();else if(t===2&&a==='gobernantes')out=incas(b);else if(t===4&&a==='comparar')out=compare(b,id);else if(t===0&&a==='paginas')out=pageGuide(b);else if(t===5)out=cultures(a);else if(t===6)out=battlePage(a,b);else if(t===7)out=bib(a,b);else if(t===0)out=intro(Math.max(0,panels.findIndex(n=>slug(n)===a)));
+else if(s==='cronologia')out=moments(a,b);else if(t===5&&a==='comparar')out=matchCultures(b,id);else if(id&&/^h[0-9]+$/.test(id)&&R[+id.slice(1)-1]&&evURL(+id.slice(1))===location.hash.slice(1))out=oneMoment(R[+id.slice(1)-1]);else if(s==='guardadas')out=savedView();else if(t===2&&a==='gobernantes')out=incas(b);else if(t===4&&a==='comparar')out=compare(b,id);else if(t===0&&a==='paginas')out=pageGuide(b);else if(t===5)out=cultures(a);else if(t===6)out=battlePage(a,b);else if(t===7)out=bib(a,b);else if(t===0)out=intro(Math.max(0,panels.findIndex(n=>slug(n)===a)),!a)+(!a?coverCredits():'');
 else{
 let rows=R.filter(r=>r.tab===t&&r.g===g).sort(eventOrder),topics=unique(rows.map(r=>r.h)),topic=topics.find(x=>slug(x)===b),pp=L.filter(x=>all||x.cat===g);
 let left=groups.map(n=>[n,slugs[t]+'/'+slug(n)]);if(t===4)left.unshift(['Todos los gobiernos','republica/gobiernos']);
@@ -12527,8 +13115,8 @@ if(g.startsWith('Primer militarismo'))out+='<ul>'+reading('1827–1872','Los jef
 if(g.startsWith('Segundo militarismo'))out+='<ul class="bullets">'+reading('1883','La paz con Chile inicia la reconstrucción nacional.')+reading('1885–1895','Desde la renuncia de Iglesias hasta la caída de Cáceres se desarrolla la etapa central del segundo militarismo.')+'</ul>'+citation('Samaniego Revatta, 2019, pp. 305–307; Museo del Congreso, s. f.-b');
 if(g.startsWith('Segundo civilismo'))out+='<ul>'+reading('1895','La caída de Cáceres y el ascenso de Piérola marcan el comienzo del periodo para algunos historiadores.')+reading('1899','Samaniego sitúa el inicio de la República Aristocrática al terminar el gobierno de Piérola. Ambas fechas de inicio llevan al cierre de 1919.')+'</ul>'+citation('Contreras et al., 2010, p. 372; Samaniego Revatta, 2019, p. 309')}
 if(isGov){
-if(!id)out+='<p class="note">Algunos mandatos coinciden porque hubo encargos temporales o gobiernos rivales.</p>';
-if(all||pp.length>5)out+='<label class="tiny">Ir a un mandato<select id="jumpGov"><option value="">Selecciona un nombre y una fecha</option>'+pp.map(r=>'<option value="'+govURL(r)+'" '+(id==='g'+r.id?'selected':'')+'>'+r.dates+' · '+r.name+'</option>').join('')+'</select></label>';
+if(!id)out+='<p class="note">En ciertos años coexistieron gobiernos rivales.</p>';
+if(!all&&pp.length>5)out+='<label class="tiny">Ir a un mandato<select id="jumpGov"><option value="">Selecciona un nombre y una fecha</option>'+pp.map(r=>'<option value="'+govURL(r)+'" '+(id==='g'+r.id?'selected':'')+'>'+r.dates+' · '+r.name+'</option>').join('')+'</select></label>';
 out+=selectedList(pp,all,id);
 if(id)out+=refer(main+'/gobiernos','Todos los gobiernos de este periodo');
 }else{
@@ -12536,10 +13124,10 @@ let rr=rows.filter(r=>!topic||r.h===topic);out+=tools(rr.length+' fichas');rr.fo
 }
 if(!all&&!id){let j=groups.indexOf(g);out+='<div class="bar">'+(j?button('← Anterior',false,slugs[t]+'/'+slug(groups[j-1])):'')+(j+1<groups.length?button('Siguiente periodo →',false,slugs[t]+'/'+slug(groups[j+1])):t<4?button(tabs[t+1]+' →',false,slugs[t+1]):'')+'</div>'}
 out+='</section></div>'}
-$('page').innerHTML=out;
+$('page').innerHTML=out;connect6();
 if($('lookup'))$('lookup').onsubmit=e=>{e.preventDefault();go('periodizacion/paginas/'+$('leaf').value)};if($('term0'))for(let j of [0,1])$('term'+j).onchange=()=>go('republica/comparar/'+$('term0').value+'/'+$('term1').value);if($('jumpGov'))$('jumpGov').onchange=e=>{if(e.target.value)go(e.target.value)};if(t===6&&!q)mountAtlas();if($('choose'))$('choose').onchange=e=>go(e.target.value);
 
-if(typeof document.querySelector==='function'){let active=$('page').querySelector('.left [aria-pressed=true]');if(active)active.parentNode.scrollTop=Math.max(0,active.offsetTop-80);let title=document.querySelector('#page h1')?.textContent;document.title=(q?'Buscar':t===2&&a==='gobernantes'?document.querySelector('#page .panel h2')?.textContent:title||'Cronología')+' · Historia del Perú'}if(!q){if(id&&/^[hg]\d+$/.test(id)&&$(id))$(id).scrollIntoView();else window.scrollTo(0,0)}
+if(typeof document.querySelector==='function'){let active=$('page').querySelector('.left [aria-pressed=true]');if(active)active.parentNode.scrollTop=Math.max(0,active.offsetTop-80);let title=document.querySelector('#page h1')?.textContent;document.title=title==='Historia del Perú'?'Historia del Perú · Guía interactiva':(q?'Buscar':t===2&&a==='gobernantes'?document.querySelector('#page .panel h2')?.textContent:title||'Cronología')+' · Historia del Perú'}if(!q){if(id&&/^[g]\d+$/.test(id)&&$(id))$(id).scrollIntoView();else window.scrollTo(0,0)}
 }
 document.addEventListener('error',e=>{let m=e.target;if(m.tagName!=='IMG'||!m.closest('figure'))return;if(!m.dataset.retried&&m.src.includes('/thumb/')){m.dataset.retried='1';m.onerror=null;m.hidden=false;m.src=m.src.replace('/thumb/','/').split('/').slice(0,-1).join('/');return}if(!m.dataset.retried&&m.parentElement.href&&m.src!==m.parentElement.href&&m.parentElement.href.includes('upload.wikimedia.org')){m.dataset.retried='1';m.onerror=null;m.src=m.parentElement.href;return}m.onerror=null;m.hidden=true;let a=m.closest('a');if(a&&!a.querySelector('.imageError')){let text=document.createElement('span');text.className='imageError';text.textContent='Consultar imagen en su colección · '+m.alt+' ↗';a.appendChild(text)}},true)
 function go(s){$('q').value='';if(location.hash==='#'+s)render();else location.hash=s}
